@@ -1,0 +1,175 @@
+program_id,program_name,category,location,price,capacity,program_start,program_end,instructor_id,program_status
+160,Pottery Workshop,Arts,Southport,83.49,82,2023-07-18 00:00:00,2023-08-29 00:00:00,22,Completed
+151,Pottery Workshop,Arts,Southport,80.08,84,2023-01-04 00:00:00,2023-02-15 00:00:00,17,Completed
+132,After-School Enrichment,After-School Programs,Eastgate,144.37,305,2024-01-17 00:00:00,2024-05-08 00:00:00,2,Completed
+33,Adult Fitness Bootcamp,Fitness,Southport,97.73,203,2024-09-07 00:00:00,2024-11-02 00:00:00,11,Completed
+157,Tennis Lessons - Advanced,Tennis,Lakeside Park,194.63,77,2026-07-09 00:00:00,2026-09-03 00:00:00,26,Active
+87,Family Fun Nights,Family Recreation,Riverbend Central,46.04,553,2025-09-14 00:00:00,2025-11-09 00:00:00,18,Completed
+142,Yoga & Wellness,Fitness,Millbrook,103.44,176,2026-09-18 00:00:00,2026-12-11 00:00:00,20,Upcoming
+100,Youth Basketball League,Basketball,North Ridge,96.44,397,2024-04-20 00:00:00,2024-06-29 00:00:00,43,Completed
+86,Family Fun Nights,Family Rec,Riverbend Central,47.46,530,2025-01-07 00:00:00,2025-03-04 00:00:00,9,Completed
+64,After-School Enrichment,After-School Programs,Riverbend Central,230.93,335,2024-04-17 00:00:00,2024-08-07 00:00:00,22,Completed
+115,Adult Water Fitness,Swimming,Lakeside Park,144.04,138,2024-04-03 00:00:00,2024-06-12 00:00:00,5,Completed
+81,Pickleball Open Play Pass,Pickleball,Lakeside Park,91.97,484,2026-04-19 00:00:00,2026-07-12 00:00:00,4,Completed
+159,Adult Soccer League,Soccer,Eastgate,68.37,231,2024-01-08 00:00:00,2024-03-18 00:00:00,19,Completed
+84,Pickleball Open Play Pass,Pickleball,Millbrook,63.96,418,2025-04-07 00:00:00,2025-06-30 00:00:00,39,Completed
+116,Adult Fitness Bootcamp,Fitness,Eastgate,65.19,212,2023-01-16 00:00:00,2023-03-13 00:00:00,26,Completed
+107,Learn to Swim,Swimming,Riverbend Central,149.5,152,2023-09-06 00:00:00,2023-10-18 00:00:00,45,Completed
+117,Adult Fitness Bootcamp,Fitness,North Ridge,119.4,218,2025-09-10 00:00:00,2025-11-05 00:00:00,5,Completed
+95,Youth Art Studio,Arts,Riverbend Central,85.41,129,2025-07-20 00:00:00,2025-09-14 00:00:00,30,Completed
+96,Family Swim Sessions,Family Recreation,Lakeside Park,74.23,282,2025-09-01 00:00:00,2025-10-27 00:00:00,44,Completed
+52,Summer Day Camp,Summer Camps,South Port,396.2,572,2026-07-17 00:00:00,2026-09-11 00:00:00,10,Active
+146,Pickleball Open Play Pass,Pickleball,Riverbend Central,69.72,461,2025-01-03 00:00:00,2025-03-28 00:00:00,10,Completed
+85,Pickleball Open Play Pass,Pickleball,Lakeside Park,92.93,492,2026-09-16 00:00:00,2026-12-09 00:00:00,1,Upcoming
+14,Learn to Swim,Swimming,North Ridge,150.39,179,2026-04-16 00:00:00,2026-05-28 00:00:00,38,Completed
+99,Adult Fitness Bootcamp,Fitness,Riverbend Central,0,181,2025-01-16 00:00:00,2025-03-13 00:00:00,45,Completed
+89,Family Swim Sessions,Family Recreation,Riverbend Central,58.6,316,2026-04-08 00:00:00,2026-06-03 00:00:00,39,Completed
+67,After-School Enrichment,After-School Programs,Millbrook,234.87,329,2025-04-14 00:00:00,2025-08-04 00:00:00,19,Completed
+149,Youth Basketball League,Basketball,Riverbend Central,93.91,399,2023-07-06 00:00:00,2023-09-14 00:00:00,25,Completed
+126,Tennis Lessons - Beginner,Tennis,Lakeside Park,131.65,104,2024-01-14 00:00:00,2024-03-10 00:00:00,38,Completed
+25,Tennis Lessons - Beginner,Tennis,Lakeside Park,136.61,108,2024-04-11 00:00:00,2024-06-06 00:00:00,26,Completed
+92,Learn to Swim,Swimming,Riverbend Central,167.11,177,2025-07-20 00:00:00,2025-08-31 00:00:00,21,Completed
+37,Youth Art Studio,Arts,Riverbend Central,84.33,135,2023-09-10 00:00:00,2023-11-05 00:00:00,,Completed
+123,Pickleball Open Play Pass,Pickleball,Riverbend Central,67.95,419,2025-04-17 00:00:00,2025-07-10 00:00:00,6,Completed
+109,Pickleball League,pickleball,Lakeside Park,114.54,272,2024-09-07 00:00:00,2024-11-16 00:00:00,26,Completed
+46,Pottery Workshop,Arts,Riverbend Central,97.01,84,2023-07-02 00:00:00,2023-08-13 00:00:00,26,Completed
+125,Family Fun Nights,Family Recreation,Millbrook,43.49,505,2025-01-20 00:00:00,2025-03-17 00:00:00,17,Completed
+61,Summer Day Camp,Summer Camps,Eastgate,263.92,564,2025-07-02 00:00:00,2025-08-27 00:00:00,13,Completed
+12,Adult Soccer League,Soccer,eastgate,75.22,239,2026-09-03 00:00:00,2026-11-12 00:00:00,20,Upcoming
+108,Youth Art Studio,Arts,North Ridge,73.23,121,2023-07-05 00:00:00,2023-08-30 00:00:00,36,Completed
+161,Adult Basketball League,Basketball,Eastgate,75.39,247,2026-04-08 00:00:00,2026-06-17 00:00:00,41,Completed
+105,Family Fun Nights,Family Recreation,North Ridge,41.06,580,2024-07-09 00:00:00,2024-09-03 00:00:00,38,Completed
+120,After-School Enrichment,After-School Programs,Eastgate,128.03,348,2023-04-10 00:00:00,2023-07-31 00:00:00,1,Completed
+163,Competitive Swim Team,Swimming,Lakeside Park,268.85,101,2025-04-15 00:00:00,2025-07-08 00:00:00,42,Completed
+171,Learn to Swim,Swimming,Lakeside Park,206.66,192,2026-04-12 00:00:00,2026-05-24 00:00:00,1,Completed
+38,Youth Art Studio,Arts,Southport,70.7,119,2023-01-18 00:00:00,2023-03-15 00:00:00,11,Completed
+29,Tennis Lessons - Advanced,tennis,Lakeside Park,152.35,76,2023-09-01 00:00:00,2023-10-27 00:00:00,28,Completed
+97,Pickleball League,Pickleball,Southport,81.04,306,2025-04-02 00:00:00,2025-06-11 00:00:00,22,Completed
+162,Family Fun Nights,Family Recreation,Riverbend Central,47.67,553,2026-04-15 00:00:00,2026-04-01 00:00:00,9,Completed
+134,Adult Soccer League,Soccer,Eastgate,83.9,233,2026-07-16 00:00:00,2026-09-24 00:00:00,18,Active
+98,Youth Art Studio,Arts,Riverbend Central,88.21,113,2025-01-11 00:00:00,2025-03-08 00:00:00,40,Completed
+6,Adult Basketball League,Basketball,Riverbend Central,124.6,251,2024-01-12 00:00:00,2024-03-22 00:00:00,7,Completed
+18,Competitive Swim Team,Swimming,Lakeside Park,247.24,110,2024-07-14 00:00:00,2024-10-06 00:00:00,31,Completed
+122,Learn to Swim,Swimming,Lakeside Park,188.57,177,2025-07-12 00:00:00,2025-08-23 00:00:00,43,Completed
+110,Adult Basketball League,Basketball,Eastgate,74.73,258,2026-09-05 00:00:00,2026-11-14 00:00:00,1,Upcoming
+121,Youth Basketball League,Basketball,Riverbend Central,97.24,428,2024-04-08 00:00:00,2024-06-17 00:00:00,14,Completed
+50,Pottery Workshop,Arts,Riverbend Central,101.9,83,2026-09-01 00:00:00,2026-10-13 00:00:00,25,Upcoming
+75,Pickleball League,Pickleball,Southport,74.33,262,2023-07-04 00:00:00,2023-09-12 00:00:00,18,Completed
+47,Pottery Workshop,Arts,Riverbend Central,-97.98,80,2024-04-04 00:00:00,2024-05-16 00:00:00,42,Completed
+164,Pickleball League,Pickleball,Southport,78.63,291,2026-07-12 00:00:00,2026-09-20 00:00:00,21,Active
+66,After-School Enrichment,After-School Programs,North Ridge,264.64,307,2026-04-03 00:00:00,2026-07-24 00:00:00,21,Completed
+41,Youth Art Studio,Arts,North Ridge,80.98,129,2024-01-13 00:00:00,2024-03-09 00:00:00,40,Completed
+156,Pickleball League,Pickleball,Riverbend Central,90.36,318,2024-01-07 00:00:00,2024-03-17 00:00:00,27,Completed
+118,Pottery Workshop,Arts,Southport,89.38,77,2024-04-08 00:00:00,2024-05-20 00:00:00,3,Completed
+150,Youth Basketball League,Basketball,Millbrook,94.16,373,2026-01-13 00:00:00,2026-03-24 00:00:00,2,Completed
+23,Adult Water Fitness,Swimming,Lakeside Park,151.2,150,2026-01-05 00:00:00,2026-03-16 00:00:00,29,Completed
+63,After-School Enrichment,After-School Programs,Millbrook,243.58,335,2026-01-07 00:00:00,2026-04-29 00:00:00,37,Completed
+65,After-School Enrichment,After-School Programs,North Ridge,242.9,325,2026-09-02 00:00:00,2026-12-23 00:00:00,N/A,Upcoming
+27,Tennis Lessons - Beginner,Tennis,Lakeside Park,129.61,102,2023-04-03 00:00:00,2023-05-29 00:00:00,8,Completed
+79,Pickleball League,Pickleball,Millbrook,78.61,302,2024-09-08 00:00:00,2024-11-17 00:00:00,30,Completed
+42,Youth Art Studio,Arts,North Ridge,80.96,123,2025-09-20 00:00:00,2025-11-15 00:00:00,15,Completed
+53,Summer Day Camp,Summer Camps,Southport,352.08,451,2023-07-09 00:00:00,2023-09-03 00:00:00,26,Completed
+153,Learn to Swim,Swimming,Lakeside Park,203.55,186,2026-07-12 00:00:00,2026-08-23 00:00:00,30,Cancelled
+8,Youth Soccer Clinic,Soccer,Riverbend Central,92.86,336,2023-09-12 00:00:00,2023-11-07 00:00:00,46,Completed
+154,Youth Basketball League,Basketball,North Ridge,98.8,426,2026-07-14 00:00:00,2026-09-22 00:00:00,42,Active
+112,Pickleball League,Pickleball,North Ridge,89.96,315,2025-01-16 00:00:00,2025-03-27 00:00:00,23,Completed
+71,After-School Enrichment,After-School Programs,Riverbend Central,227.32,339,2024-01-10 00:00:00,2024-05-01 00:00:00,24,Completed
+148,Family Swim Sessions,Family Recreation,Lakeside Park,69.88,299,2026-04-07 00:00:00,2026-06-02 00:00:00,22,Completed
+166,Pickleball League,Pickleball,North Ridge,85.98,316,2026-07-01 00:00:00,2026-09-09 00:00:00,8,Active
+9,Youth Soccer Clinic,Soccer,Riverbend Central,103.64,360,2024-09-20 00:00:00,2024-11-15 00:00:00,22,Completed
+83,Pickleball Open Play Pass,Pickleball,Millbrook,67.6,496,2026-01-12 00:00:00,2026-04-06 00:00:00,40,Completed
+80,Pickleball Open Play Pass,Pickleball,Lakeside Park,84.38,446,2025-04-03 00:00:00,2025-06-26 00:00:00,1,Completed
+103,Learn to Swim,Swimming,North Ridge,131.48,158,2023-09-16 00:00:00,2023-10-28 00:00:00,,Completed
+106,Tennis Lessons - Beginner,Tennis,Millbrook,103.65,113,2026-09-04 00:00:00,2026-10-30 00:00:00,30,Upcoming
+30,Tennis Lessons - Advanced,Tennis,Lakeside Park,171.66,65,2025-07-18 00:00:00,2025-09-12 00:00:00,37,Completed
+4,Adult Basketball League,Basketball,Riverbend Central,130.63,270,2025-07-15 00:00:00,2025-09-23 00:00:00,37,Completed
+40,Youth Art Studio,Arts,Southport,68.03,119,2024-01-02 00:00:00,2024-02-27 00:00:00,8,Completed
+114,Yoga & Wellness,Fitness,Riverbend Central,107.29,162,2024-01-05 00:00:00,2024-03-29 00:00:00,34,Completed
+78,Pickleball League,Pickleball,Southport,76.49,342,2026-01-09 00:00:00,2025-12-26 00:00:00,33,Completed
+145,Adult Water Fitness,Swimming,Lakeside Park,135.45,131,2026-07-18 00:00:00,2026-09-26 00:00:00,40,Active
+133,Summer Day Camp,Summer Camps,North Ridge,411.66,461,2024-07-20 00:00:00,2024-09-14 00:00:00,46,Completed
+55,Summer Day Camp,Summer Camps,Riverbend Central,399.37,570,2026-07-19 00:00:00,2026-09-13 00:00:00,3,Active
+91,Family Swim Sessions,Family Recreation,Riverbend Central,53.21,313,2024-07-15 00:00:00,2024-09-09 00:00:00,40,Completed
+144,Yoga & Wellness,Fitness,Riverbend Central,112.99,195,2026-07-01 00:00:00,2026-09-23 00:00:00,10,Active
+44,Youth Art Studio,Arts,North Ridge,78.1,128,2026-09-03 00:00:00,2026-10-29 00:00:00,21,Upcoming
+127,Pickleball League,Pickleball,Riverbend Central,87.84,348,2026-07-10 00:00:00,2026-09-18 00:00:00,,Cancelled
+49,Pottery Workshop,Arts,Southport,80.4,81,2025-04-16 00:00:00,2025-05-28 00:00:00,18,Completed
+135,Youth Basketball League,Basketball,Riverbend Central,110.07,435,2025-04-02 00:00:00,2025-06-11 00:00:00,14,Completed
+60,Summer Day Camp,Summer Camps,Eastgate,245.64,453,2023-07-12 00:00:00,2023-09-06 00:00:00,31,Completed
+16,Competitive Swim Team,Swimming,Lakeside Park,252.89,110,2023-09-19 00:00:00,2023-12-12 00:00:00,30,Completed
+54,Summer Day Camp,Summer Camps,Millbrook,339.73,466,2024-07-13 00:00:00,2024-09-07 00:00:00,29,Completed
+21,Competitive Swim Team,Swimming,Lakeside Park,258.65,99,2026-01-16 00:00:00,2026-04-10 00:00:00,17,Completed
+15,Learn to Swim,Swimming,Riverbend Central,154.22,166,2024-04-10 00:00:00,2024-05-22 00:00:00,16,Completed
+165,Adult Fitness Bootcamp,Fitness,Southport,105.76,199,2025-09-15 00:00:00,2025-11-10 00:00:00,4,Completed
+77,Pickleball League,Pickleball,Riverbend Central,-87.92,300,2026-04-06 00:00:00,2026-06-15 00:00:00,24,Completed
+10,Adult Soccer League,Soccer,North Ridge,132.03,219,2025-09-20 00:00:00,2025-11-29 00:00:00,16,Completed
+141,Adult Fitness Bootcamp,Fitness,Eastgate,63.81,196,2023-09-17 00:00:00,2023-11-12 00:00:00,37,Completed
+13,Learn to Swim,Swimming,Lakeside Park,192.18,162,2025-01-17 00:00:00,2025-02-28 00:00:00,12,Completed
+17,Competitive Swim Team,Swimming,Lakeside,240.33,110,2024-09-20 00:00:00,2024-12-13 00:00:00,9,Completed
+48,Pottery Workshop,Arts,Riverbend Central,104.08,86,2024-07-07 00:00:00,2024-08-18 00:00:00,34,Completed
+59,Summer Day Camp,Summer Camps,Southport,369.54,504,2024-07-04 00:00:00,2024-08-29 00:00:00,14,Completed
+158,Learn to Swim,Swimming,Lakeside Park,218.16,185,2026-01-07 00:00:00,2026-02-18 00:00:00,7,Completed
+131,Yoga & Wellness,Fitness,Lakeside Park,121.65,179,2024-04-17 00:00:00,2024-07-10 00:00:00,1,Completed
+22,Adult Water Fitness,Swimming,Riverbend Central,104.58,155,2023-01-05 00:00:00,2023-03-16 00:00:00,5,Completed
+19,Competitive Swim Team,Swimming,Lakeside Park,251.9,101,2023-01-06 00:00:00,2023-03-31 00:00:00,19,Completed
+51,Summer Day Camp,Summer Camps,Riverbend Central,400.7,459,2023-07-13 00:00:00,2023-09-07 00:00:00,35,Completed
+169,Youth Soccer Clinic,Soccer,North Ridge,104.65,353,2025-01-05 00:00:00,2025-03-02 00:00:00,14,Completed
+3,Youth Basketball League,Basketball,Riverbend Central,119.19,414,2026-07-18 00:00:00,2026-09-26 00:00:00,20,Active
+32,Adult Fitness Bootcamp,Fitness,Southport,99.18,204,2025-01-10 00:00:00,2025-03-07 00:00:00,34,Cancelled
+82,Pickleball Open Play Pass,Pickleball,Riverbend Central,69.86,430,2025-07-14 00:00:00,2025-10-06 00:00:00,6,Completed
+140,Adult Basketball League,Basketball,Eastgate,71.17,-10,2023-04-05 00:00:00,2023-06-14 00:00:00,12,Completed
+74,Pickleball League,Pickleball,Riverbend Central,83.28,267,2023-09-19 00:00:00,2023-11-28 00:00:00,1,Completed
+102,Learn to Swim,Swimming,North Ridge,143.12,164,2025-04-08 00:00:00,2025-05-20 00:00:00,43,Completed
+58,Summer Day Camp,Summer Camps,Millbrook,379.07,533,2026-07-13 00:00:00,2026-09-07 00:00:00,28,Active
+31,Adult Fitness Bootcamp,Fitness,North Ridge,111.27,210,2023-01-14 00:00:00,2023-03-11 00:00:00,15,Completed
+130,Adult Fitness Bootcamp,Fitness,Riverbend Central,106.26,196,2023-09-11 00:00:00,2023-11-06 00:00:00,44,Completed
+34,Yoga & Wellness,Fitness,Riverbend Central,100.39,195,2025-09-05 00:00:00,2025-11-28 00:00:00,5,Completed
+129,Family Swim Sessions,Family Recreation,Riverbend Central,50.92,293,2024-04-03 00:00:00,2024-05-29 00:00:00,40,Completed
+147,Pickleball League,Pickleball,North Ridge,88.34,317,2026-01-08 00:00:00,2026-03-19 00:00:00,17,Completed
+28,Tennis Lessons - Advanced,Tennis,Lakeside Park,166.81,77,2024-07-15 00:00:00,2024-09-09 00:00:00,44,Completed
+155,Youth Basketball League,Basketball,North Ridge,111.27,439,2026-01-15 00:00:00,2026-03-26 00:00:00,10,Completed
+124,Pickleball League,Pickleball,Millbrook,75.76,292,2024-07-08 00:00:00,2024-09-16 00:00:00,26,Completed
+60,Summer Day Camp,Summer Camps,Eastgate,245.64,453,2023-07-12 00:00:00,2023-09-06 00:00:00,31,Completed
+101,Tennis Lessons - Advanced,Tennis,Lakeside Park,162.9,75,2024-01-15 00:00:00,2024-03-11 00:00:00,10,Completed
+139,Yoga & Wellness,Fitness,Riverbend Central,105.22,186,2024-04-12 00:00:00,2024-07-05 00:00:00,4,Completed
+62,Summer Day Camp,Summer Camps,Riverbend Central,380.14,538,2024-07-01 00:00:00,2024-08-26 00:00:00,26,Completed
+36,Yoga & Wellness,Fitness,Riverbend Central,102.9,172,2026-01-14 00:00:00,2026-04-08 00:00:00,17,Cancelled
+11,Adult Soccer League,Soccer,North Ridge,118.77,250,2025-01-15 00:00:00,2025-03-26 00:00:00,36,Completed
+168,Learn to Swim,Swimming,North Ridge,152.14,175,2025-01-05 00:00:00,2025-02-16 00:00:00,14,Completed
+72,Pickleball League,Pickleball,millbrook,82.44,290,2026-09-16 00:00:00,2026-11-25 00:00:00,19,Upcoming
+170,Summer Day Camp,Summer Camps,eastgate,219.05,499,2024-07-12 00:00:00,2024-09-06 00:00:00,29,Completed
+94,Learn to Swim,Swimming,North Ridge,150.03,169,2024-09-08 00:00:00,2024-10-20 00:00:00,22,Completed
+119,Pickleball League,Pickleball,Southport,74.11,322,2025-07-02 00:00:00,2025-09-10 00:00:00,44,Completed
+2,Youth Basketball League,Basketball,Riverbend Central,115.78,376,2026-01-09 00:00:00,2026-03-20 00:00:00,32,Completed
+84,Pickleball Open Play Pass,Pickleball,Millbrook,63.96,418,2025-04-07 00:00:00,2025-06-30 00:00:00,39,Completed
+167,Pickleball League,Pickleball,North Ridge,93.76,317,2025-07-15 00:00:00,2025-09-23 00:00:00,42,Completed
+88,Family Fun Nights,Family Recreation,Millbrook,42.57,555,2025-07-09 00:00:00,2025-09-03 00:00:00,36,Completed
+138,Tennis Lessons - Beginner,Tennis,Lakeside Park,127.92,-10,2023-01-12 00:00:00,2023-03-09 00:00:00,19,Completed
+5,Adult Basketball League,Basketball,Eastgate,72.54,258,2023-07-09 00:00:00,2023-09-17 00:00:00,45,Completed
+39,Youth Art Studio,Arts,Southport,65.63,111,2023-09-15 00:00:00,2023-11-10 00:00:00,16,Completed
+172,Learn to Swim,Swimming,Lakeside Park,223.46,174,2026-09-01 00:00:00,2026-10-13 00:00:00,35,Cancelled
+35,Yoga & Wellness,Fitness,Riverbend Central,114.06,N/A,2026-09-18 00:00:00,2026-12-11 00:00:00,28,Upcoming
+113,Adult Soccer League,Soccer,North Ridge,129.39,246,2026-01-18 00:00:00,2026-03-29 00:00:00,29,Completed
+57,Summer Day Camp,Summer Camps,North Ridge,388.82,528,2025-07-04 00:00:00,2025-08-29 00:00:00,38,Completed
+70,After-School Enrichment,After-School Programs,Riverbend Central,233.91,325,2025-09-02 00:00:00,2025-12-23 00:00:00,11,Completed
+45,Pottery Workshop,Arts,Riverbend Central,92.61,79,2023-04-01 00:00:00,2023-05-13 00:00:00,34,Completed
+20,Competitive Swim Team,Swimming,Lakeside Park,262.04,96,2024-01-04 00:00:00,2024-03-28 00:00:00,33,Completed
+7,Youth Soccer Clinic,Soccer,North Ridge,98.71,342,2026-09-12 00:00:00,2026-11-07 00:00:00,5,Upcoming
+56,Summer Day Camp,summer camps,Riverbend Central,395.42,525,2025-07-04 00:00:00,2025-08-29 00:00:00,30,Completed
+76,Pickleball League,Pickleball,Lakeside Park,128.08,311,2026-07-07 00:00:00,2026-09-15 00:00:00,26,Active
+1,Youth Basketball League,Basketball,Millbrook,101.7,426,2025-09-14 00:00:00,2025-11-23 00:00:00,2,Completed
+136,Tennis Lessons - Advanced,Tennis,North Ridge,124.28,67,2024-01-05 00:00:00,2024-03-01 00:00:00,1,Completed
+128,Yoga & Wellness,Fitness,Lakeside Park,134.02,175,2025-01-05 00:00:00,2025-03-30 00:00:00,12,Completed
+69,After-School Enrichment,After-School Programs,Eastgate,150.37,351,2025-01-07 00:00:00,2025-04-29 00:00:00,3,Completed
+137,Yoga & Wellness,Fitness,Lakeside Park,143.51,204,2026-01-01 00:00:00,2026-03-26 00:00:00,43,Completed
+43,Youth Art Studio,arts,Southport,68.19,129,2025-09-17 00:00:00,2025-11-12 00:00:00,22,Completed
+111,Adult Fitness Bootcamp,Fitness,Riverbend Central,122.97,183,2025-07-18 00:00:00,2025-09-12 00:00:00,44,Completed
+90,Family Swim Sessions,Family Recreation,Lakeside Park,74.78,310,2026-09-11 00:00:00,2026-11-06 00:00:00,35,Upcoming
+73,Pickleball League,Pickleball,Southport,71.02,261,2024-01-05 00:00:00,2024-03-15 00:00:00,34,Completed
+24,Adult Water Fitness,Swimming,Lakeside Park,132.36,155,2025-01-12 00:00:00,2025-03-23 00:00:00,12,Completed
+143,Summer Day Camp,Summer Camps,Eastgate,251.63,505,2026-07-01 00:00:00,2026-08-26 00:00:00,23,Active
+93,Adult Basketball League,Basketball,Eastgate,69.46,262,2024-09-03 00:00:00,2024-11-12 00:00:00,30,Completed
+104,Adult Water Fitness,Swimming,Lakeside Park,145.86,130,2025-09-17 00:00:00,2025-11-26 00:00:00,13,Completed
+152,Yoga & Wellness,Fitness,Riverbend Central,95.64,165,2023-07-18 00:00:00,2023-10-10 00:00:00,31,Completed
+68,After-School Enrichment,after-school programs,Riverbend Central,239.47,352,2023-04-13 00:00:00,2023-08-03 00:00:00,8,Completed
+26,Tennis Lessons - Beginner,Tennis,Lakeside Park,153.94,110,2026-01-12 00:00:00,2026-03-09 00:00:00,41,Completed

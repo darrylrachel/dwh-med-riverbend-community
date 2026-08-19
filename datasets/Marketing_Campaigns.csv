@@ -1,0 +1,785 @@
+campaign_id,campaign_date,channel,campaign_name,spend,impressions,clicks,conversions
+636,2025-12-15 00:00:00,Instagram,Instagram - Referral Bonus Drive (Fall 2025),1241.52,107638,1598,114
+160,2023-09-26 00:00:00,Local Print,Local Print - Family Weekend Special (Fall 2023),286.13,1872,60,8
+35,02/23/2023,Community Partner,Community Partner - Referral Bonus Drive (Winter 2023),233.8,1440,196,54
+764,2026-07-19 00:00:00,Instagram,Instagram - Loyalty Appreciation (Summer 2026),813.89,59401,831,33
+750,2026-06-14 00:00:00,Google Ads,Google Ads - Season Kickoff (Spring 2026),422.38,11792,641,215
+541,2025-07-09 00:00:00,Facebook,Facebook - Season Kickoff (Summer 2025),1237.49,62471,1431,110
+574,2025-08-03 00:00:00,Local Print,Local Print - Family Weekend Special (Summer 2025),215.42,1132,37,1
+720,2026-04-01 00:00:00,Referral Program,Referral Program - Enrollment Reminder (Spring 2026),224.29,1357,155,56
+253,2024-03-17 00:00:00,Facebook,Facebook - Family Weekend Special (Winter 2024),754.74,33682,628,51
+382,2024-10-04 00:00:00,Facebook,Facebook - Registration Push (Fall 2024),1372.28,61907,868,85
+147,2023-09-08 00:00:00,Facebook,Facebook - Registration Push (Fall 2023),285.63,12793,199,25
+467,2025-02-05 00:00:00,Community Partner,Community Partner - Referral Bonus Drive (Winter 2025),252.13,1802,350,128
+54,2023-03-17 00:00:00,Referral Program,Referral Program - Family Weekend Special (Winter 2023),157.69,733,89,32
+595,2025-10-16 00:00:00,Facebook,Facebook - Program Highlight (Fall 2025),984.24,50539,1328,67
+761,2026-07-18 00:00:00,Instagram,Instagram - Family Weekend Special (Summer 2026),1151.8,92165,1649,166
+768,2026-07-11 00:00:00,Google Ads,Google Ads - New Program Awareness (Summer 2026),358.84,11192,587,83
+210,2023-12-07 00:00:00,Google Ads,Google Ads - Enrollment Reminder (Fall 2023),296.55,7991,340,50
+329,2024-07-04 00:00:00,Instagram,Instagram - Referral Bonus Drive (Summer 2024),860.68,62929,912,61
+746,2026-06-01 00:00:00,Instagram,Instagram - Last Chance Signup (Spring 2026),1115.47,51710,1020,48
+317,2024-06-05 00:00:00,Google Ads,Google Ads - Program Highlight (Spring 2024),610.3,23632,1188,159
+395,2024-10-07 00:00:00,Community Partner,Community Partner - Last Chance Signup (Fall 2024),240.87,1460,183,66
+622,2025-11-25 00:00:00,Google Ads,Google Ads - Program Highlight (Fall 2025),904.48,35087,2281,294
+652,2026-01-15 00:00:00,Facebook,Facebook - Referral Bonus Drive (Winter 2026),1570.6,91610,1886,144
+203,2023-12-06 00:00:00,Instagram,Instagram - Early Bird Promo (Fall 2023),672.04,33511,407,53
+233,2024-01-06 00:00:00,Community Partner,Community Partner - Enrollment Reminder (Winter 2024),253.31,2182,159,25
+252,2024-02-14 00:00:00,Referral Program,Referral Program - Open House Promo (Winter 2024),129.06,664,84,28
+524,2025-06-27 00:00:00,Facebook,Facebook - New Program Awareness (Spring 2025),620.41,56920,1093,113
+397,2024-11-25 00:00:00,Facebook,Facebook - Family Weekend Special (Fall 2024),1041.61,64600,1348,178
+62,2023-04-28 00:00:00,Instagram,Instagram - Enrollment Reminder (Spring 2023),565.74,32502,398,34
+61,2023-04-09 00:00:00,Instagram,Instagram - New Program Awareness (Spring 2023),447.86,22756,281,48
+534,2025-06-03 00:00:00,Google Ads,Google Ads - Last Chance Signup (Spring 2025),759.81,29467,1072,194
+14,2023-01-14 00:00:00,Email Newsletter,Email Newsletter - Registration Push (Winter 2023),82.34,1913,96,35
+714,2026-04-08 00:00:00,Google Ads,Google Ads - Sibling Discount Promo (Spring 2026),1081.41,61871,3076,391
+717,2026-04-06 00:00:00,Direct Mail,Direct Mail - Loyalty Appreciation (Spring 2026),921.43,6231,292,26
+99,2023-06-16 00:00:00,Google Ads,Google Ads - Program Highlight (Spring 2023),688.58,15874,541,72
+284,2024-04-28 00:00:00,Email Newsletter,Email Newsletter - Open House Promo (Spring 2024),65.01,1935,154,19
+309,2024-06-07 00:00:00,Facebook,Facebook - Program Highlight (Spring 2024),576.2,38453,990,124
+778,2026-08-06 00:00:00,Google Ads,Google Ads - Early Bird Promo (Summer 2026),638.4,17507,408,54
+141,2023-08-06 00:00:00,Direct Mail,Direct Mail - Enrollment Reminder (Summer 2023),684.12,2614,115,18
+468,2025-02-20 00:00:00,Referral Program,Referral Program - Referral Bonus Drive (Winter 2025),370.44,1923,309,103
+668,2026-02-28 00:00:00,Facebook,Facebook - Family Weekend Special (Winter 2026),1157.19,59422,1372,55
+111,2023-07-22 00:00:00,Facebook,Facebook - Loyalty Appreciation (Summer 2023),458.17,25554,525,67
+628,2025-11-23 00:00:00,Local Print,Local Print - Season Kickoff (Fall 2025),329.57,2476,71,6
+327,2024-07-12 00:00:00,Facebook,Facebook - Family Weekend Special (Summer 2024),478.12,23018,273,21
+592,2025-09-11 00:00:00,Local Print,Local Print - Loyalty Appreciation (Fall 2025),611.05,4574,115,4
+681,2026-02-07 00:00:00,Direct Mail,Direct Mail - Referral Bonus Drive (Winter 2026),1184.13,4298,164,6
+481,2025-03-11 00:00:00,Email Newsletter,Email Newsletter - Program Highlight (Winter 2025),90.36,3317,300,56
+389,2024-10-08 00:00:00,Google Ads,Google Ads - Sibling Discount Promo (Fall 2024),492.16,18114,889,186
+575,2025-08-12 00:00:00,Community Partner,Community Partner - Season Kickoff (Summer 2025),282.64,2733,323,83
+436,2025-01-17 00:00:00,Facebook,Facebook - Last Chance Signup (Winter 2025),1339.92,83264,2400,257
+409,2024-11-11 00:00:00,Email Newsletter,Email Newsletter - Enrollment Reminder (Fall 2024),161.39,2848,206,56
+420,2024-12-13 00:00:00,Instagram,Instagram - Loyalty Appreciation (Fall 2024),692.12,55743,531,63
+180,2023-10-26 00:00:00,Referral Program,Referral Program - Community Spotlight (Fall 2023),271.15,1613,281,102
+497,2025-04-14 00:00:00,Google Ads,Google Ads - Enrollment Reminder (Spring 2025),353.08,12243,413,47
+769,2026-07-11 00:00:00,Email Newsletter,Email Newsletter - Enrollment Reminder (Summer 2026),133.89,3045,292,36
+320,2024-06-25 00:00:00,Email Newsletter,Email Newsletter - Family Weekend Special (Spring 2024),77.56,1730,119,29
+672,2026-02-07 00:00:00,Instagram,Instagram - Season Kickoff (Winter 2026),1112.63,77191,1364,104
+511,2025-05-23 00:00:00,Instagram,Instagram - Last Chance Signup (Spring 2025),811.38,40476,744,38
+307,2024-06-15 00:00:00,Facebook,Facebook - Community Spotlight (Spring 2024),676.23,51649,1336,92
+290,2024-05-04 00:00:00,Facebook,Facebook - Enrollment Reminder (Spring 2024),1081.14,53159,871,113
+611,2025-10-17 00:00:00,Community Partner,Community Partner - Registration Push (Fall 2025),227.3,1434,194,61
+95,2023-06-02 00:00:00,Instagram,Instagram - Enrollment Reminder (Spring 2023),986.84,42296,524,67
+526,2025-06-08 00:00:00,Facebook,Facebook - New Program Awareness (Spring 2025),1152.63,78705,2233,199
+458,2025-02-05 00:00:00,Instagram,Instagram - Sibling Discount Promo (Winter 2025),1274.64,67799,1004,68
+670,2026-02-08 00:00:00,Facebook,Facebook - Sibling Discount Promo (Winter 2026),1455.8,93917,1625,126
+701,2026-03-18 00:00:00,Community Partner,Community Partner - Loyalty Appreciation (Winter 2026),393.6,3611,399,72
+58,2023-04-18 00:00:00,Facebook,Facebook - Referral Bonus Drive (Spring 2023),796.37,38451,546,59
+404,2024-11-12 00:00:00,Instagram,Instagram - Community Spotlight (Fall 2024),1407.85,72370,1187,106
+539,2025-06-09 00:00:00,Community Partner,Community Partner - Family Weekend Special (Spring 2025),566.92,4325,303,38
+721,2026-05-21 00:00:00,Facebook,Facebook - Referral Bonus Drive (Spring 2026),957.7,59408,793,45
+126,2023-07-14 00:00:00,Referral Program,Referral Program - New Program Awareness (Summer 2023),306.41,1642,193,63
+732,2026-05-06 00:00:00,Google Ads,Google Ads - Early Bird Promo (Spring 2026),1113.28,31871,2041,285
+128,2023-08-19 00:00:00,Facebook,Facebook - Program Highlight (Summer 2023),500.04,29373,501,66
+713,2026-04-01 00:00:00,Google Ads,Google Ads - Early Bird Promo (Spring 2026),1036.69,41528,3996,734
+570,2025-08-28 00:00:00,Google Ads,Google Ads - New Program Awareness (Summer 2025),447.87,7791,425,61
+453,2025-02-07 00:00:00,Facebook,Facebook - Registration Push (Winter 2025),939.48,61761,1163,62
+372,2024-09-08 00:00:00,Google Ads,Google Ads - Referral Bonus Drive (Fall 2024),522.86,15642,933,140
+739,2026-06-05 00:00:00,Facebook,Facebook - Early Bird Promo (Spring 2026),651.71,37839,405,16
+565,2025-08-25 00:00:00,Instagram,Instagram - Community Spotlight (Summer 2025),381.97,24046,269,22
+205,2023-12-03 00:00:00,Instagram,Instagram - Registration Push (Fall 2023),1021.74,63934,1402,68
+377,2024-09-06 00:00:00,COMMUNITY PARTNER,Community Partner - Community Spotlight (Fall 2024),197.94,1311,184,53
+139,2023-08-21 00:00:00,email newsletter,Email Newsletter - New Program Awareness (Summer 2023),56.26,1220,116,37
+685,2026-03-13 00:00:00,Facebook,Facebook - New Program Awareness (Winter 2026),1459.47,102939,2052,130
+726,2026-05-23 00:00:00,Instagram,Instagram - Referral Bonus Drive (Spring 2026),1082.05,91061,1294,50
+421,2024-12-05 00:00:00,Instagram,Instagram - Open House Promo (Fall 2024),371.86,20801,315,18
+295,2024-05-28 00:00:00,Instagram,Instagram - Season Kickoff (Spring 2024),912.53,63979,696,48
+51,2023-03-12 00:00:00,Direct Mail,Direct Mail - Sibling Discount Promo (Winter 2023),785.23,3549,221,25
+301,2024-05-10 00:00:00,Email Newsletter,Email Newsletter - Season Kickoff (Spring 2024),95.61,1757,90,22
+564,2025-08-11 00:00:00,Instagram,Instagram - Registration Push (Summer 2025),683.66,41446,627,52
+718,2026-04-05 00:00:00,Local Print,Local Print - Last Chance Signup (Spring 2026),508.72,3111,64,6
+614,2025-11-28 00:00:00,Facebook,Facebook - Family Weekend Special (Fall 2025),1354.72,75486,1073,125
+64,2023-04-08 00:00:00,Google Ads,Google Ads - Registration Push (Spring 2023),628.39,14269,556,127
+745,2026-06-12 00:00:00,Instagram,Instagram - New Program Awareness (Spring 2026),1334.18,81918,2113,93
+169,2023-10-27 00:00:00,Instagram,Instagram - Community Spotlight (Fall 2023),596.88,44322,551,51
+588,2025-09-12 00:00:00,Google Ads,Google Ads - Loyalty Appreciation (Fall 2025),792.99,26999,1169,153
+67,2023-04-03 00:00:00,Email Newsletter,Email Newsletter - Registration Push (Spring 2023),89.99,1681,153,41
+559,2025-08-02 00:00:00,Facebook,Facebook - Program Highlight (Summer 2025),647.82,34941,655,63
+347,2024-08-05 00:00:00,Instagram,Instagram - Community Spotlight (Summer 2024),848.33,63151,1725,173
+10,2023-01-21 00:00:00,Google Ads,Google Ads - Program Highlight (Winter 2023),774.41,16862,634,122
+221,2024-01-09 00:00:00,Instagram,Instagram - Open House Promo (Winter 2024),1088.48,74661,985,107
+772,2026-07-22 00:00:00,Local Print,Local Print - Last Chance Signup (Summer 2026),423.05,2367,84,5
+447,2025-01-02 00:00:00,Direct Mail,Direct Mail - Registration Push (Winter 2025),782.71,3402,151,22
+757,2026-07-11 00:00:00,Facebook,Facebook - Program Highlight (Summer 2026),1301.9,71247,826,93
+271,2024-04-09 00:00:00,Facebook,Facebook - Loyalty Appreciation (Spring 2024),388.34,21990,440,44
+479,2025-03-27 00:00:00,Google Ads,Google Ads - Loyalty Appreciation (Winter 2025),612.78,18437,1074,234
+353,2024-08-28 00:00:00,Google Ads,Google Ads - Early Bird Promo (Summer 2024),900.2,20782,1094,170
+65,2023-04-05 00:00:00,Google Ads,Google Ads - Referral Bonus Drive (Spring 2023),298.89,8240,343,39
+597,2025-10-16 00:00:00,Facebook,Facebook - Family Weekend Special (Fall 2025),700.25,38028,494,74
+546,2025-07-14 00:00:00,Instagram,Instagram - Sibling Discount Promo (Summer 2025),457.58,27561,743,36
+236,2024-02-11 00:00:00,Facebook,Facebook - Family Weekend Special (Winter 2024),449.81,20601,497,70
+730,2026-05-08 00:00:00,Google Ads,Google Ads - Referral Bonus Drive (Spring 2026),637.48,16418,580,109
+149,2023-09-13 00:00:00,Instagram,Instagram - Program Highlight (Fall 2023),547.45,27907,493,53
+218,2024-01-26 00:00:00,Facebook,Facebook - Sibling Discount Promo (Winter 2024),513.21,20287,475,59
+229,2024-01-27 00:00:00,Email Newsletter,Email Newsletter - Early Bird Promo (Winter 2024),115.15,2027,138,24
+376,2024-09-03 00:00:00,Local Print,Local Print - Loyalty Appreciation (Fall 2024),412.98,2992,96,17
+452,2025-02-07 00:00:00,Facebook,Facebook - New Program Awareness (Winter 2025),456.83,34734,867,58
+601,2025-10-16 00:00:00,Instagram,Instagram - Open House Promo (Fall 2025),584.75,29725,538,27
+486,2025-03-21 00:00:00,Referral Program,Referral Program - Loyalty Appreciation (Winter 2025),126.76,766,127,31
+260,2024-03-01 00:00:00,Instagram,Instagram - Community Spotlight (Winter 2024),375.34,19309,321,36
+573,2025-08-12 00:00:00,Direct Mail,Direct Mail - Referral Bonus Drive (Summer 2025),605.11,1930,113,17
+514,2025-05-14 00:00:00,Google Ads,Google Ads - Early Bird Promo (Spring 2025),704.4,21323,1173,172
+612,2025-10-04 00:00:00,Referral Program,Referral Program - Community Spotlight (Fall 2025),310,1634,352,71
+352,2024-08-28 00:00:00,Google Ads,Google Ads - Community Spotlight (Summer 2024),372.62,9630,290,47
+143,2023-08-12 00:00:00,Community Partner,Community Partner - New Program Awareness (Summer 2023),346.1,2044,191,53
+193,2023-11-11 00:00:00,Email Newsletter,Email Newsletter - Family Weekend Special (Fall 2023),130.54,2622,346,39
+492,2025-04-15 00:00:00,instagram,Instagram - Family Weekend Special (Spring 2025),541.6,37021,803,38
+279,2024-04-09 00:00:00,Google,Google Ads - Program Highlight (Spring 2024),758.26,24561,1695,182
+431,2024-12-25 00:00:00,Community Partner,Community Partner - Family Weekend Special (Fall 2024),316.38,2870,280,72
+396,2024-10-21 00:00:00,Referral Program,Referral Program - Last Chance Signup (Fall 2024),149.45,552,117,42
+578,2025-09-06 00:00:00,Facebook,Facebook - Sibling Discount Promo (Fall 2025),1109.44,55974,950,113
+230,2024-01-28 00:00:00,Email Newsletter,Email Newsletter - Referral Bonus Drive (Winter 2024),75.56,2083,202,50
+633,2025-12-08 00:00:00,Facebook,Facebook - Early Bird Promo (Fall 2025),840.67,58808,1376,283
+544,2025-07-27 00:00:00,Facebook,Facebook - Referral Bonus Drive (Summer 2025),736.84,39536,651,50
+257,2024-03-04 00:00:00,Instagram,Instagram - Early Bird Promo (Winter 2024),275.34,15555,221,30
+297,2024-05-01 00:00:00,Google Ads,Google Ads - Early Bird Promo (Spring 2024),397.05,15462,1030,120
+594,2025-09-28 00:00:00,Referral Program,Referral Program - Community Spotlight (Fall 2025),305.39,1508,246,54
+328,2024-07-03 00:00:00,Facebook,Facebook - Referral Bonus Drive (Summer 2024),1200.73,54846,961,162
+286,2024-04-15 00:00:00,Local Print,Local Print - Early Bird Promo (Spring 2024),195.71,1129,64,6
+646,2025-12-24 00:00:00,Local Print,Local Print - Family Weekend Special (Fall 2025),329.96,1985,80,6
+75,2023-05-03 00:00:00,Facebook,Facebook - Early Bird Promo (Spring 2023),357.37,30350,281,26
+278,2024-04-18 00:00:00,Instagram,Instagram - Loyalty Appreciation (Spring 2024),333.76,20074,331,38
+129,2023-08-15 00:00:00,Facebook,Facebook - Open House Promo (Summer 2023),456.39,25243,433,43
+568,2025-08-17 00:00:00,Google Ads,Google Ads - Registration Push (Summer 2025),1103.75,23350,1165,115
+110,2023-07-06 00:00:00,Facebook,Facebook - Loyalty Appreciation (Summer 2023),381.7,19544,294,34
+26,2023-02-09 00:00:00,Instagram,Instagram - New Program Awareness (Winter 2023),569.77,34259,775,86
+408,2024-11-25 00:00:00,Google Ads,Google Ads - Enrollment Reminder (Fall 2024),953.79,42261,1775,366
+243,2024-02-09 00:00:00,Google Ads,Google Ads - Loyalty Appreciation (Winter 2024),297.98,9218,444,66
+154,2023-09-04 00:00:00,Google Ads,Google Ads - Open House Promo (Fall 2023),681.46,15948,630,102
+490,2025-04-20 00:00:00,Facebook,Facebook - Family Weekend Special (Spring 2025),1077.66,76435,2185,77
+100,2023-06-03 00:00:00,Google Ads,Google Ads - Open House Promo (Spring 2023),553.51,18549,542,60
+25,2023-02-23 00:00:00,Instagram,Instagram - Sibling Discount Promo (Winter 2023),410.08,29947,679,69
+535,2025-06-28 00:00:00,Email Newsletter,Email Newsletter - Family Weekend Special (Spring 2025),144.98,3237,361,117
+542,2025-07-14 00:00:00,Facebook,Facebook - Open House Promo (Summer 2025),1169.51,58586,1710,228
+776,2026-08-07 00:00:00,Google Ads,Google Ads - Sibling Discount Promo (Summer 2026),349.71,9924,395,112
+308,2024-06-10 00:00:00,Facebook,Facebook - Program Highlight (Spring 2024),1171.98,60019,642,81
+322,2024-06-25 00:00:00,Local Print,Local Print - Sibling Discount Promo (Spring 2024),309.62,1519,62,4
+454,2025-02-08 00:00:00,Facebook,Facebook - Family Weekend Special (Winter 2025),1209.12,61197,767,46
+506,2025-05-20 00:00:00,Facebook,Facebook - Registration Push (Spring 2025),922.07,37971,944,113
+319,2024-06-05 00:00:00,Email Newsletter,Email Newsletter - Open House Promo (Spring 2024),90.08,2623,287,30
+71,2023/04/09,Community Partner,Community Partner - New Program Awareness (Spring 2023),158.45,1457,233,42
+706,2026-04-06 00:00:00,Facebook,Facebook - Program Highlight (Spring 2026),1737.95,77833,1515,164
+300,2024-05-20 00:00:00,Google Ads,Google Ads - Loyalty Appreciation (Spring 2024),360.69,8675,330,36
+609,2025-10-08 00:00:00,Direct Mail,Direct Mail - Early Bird Promo (Fall 2025),668.52,2611,115,13
+187,2023-11-12 00:00:00,instagram,Instagram - Early Bird Promo (Fall 2023),566.85,42040,920,57
+566,2025-08-07 00:00:00,Instagram,Instagram - New Program Awareness (Summer 2025),668.97,51508,866,93
+337,2024-07-27 00:00:00,Email Newsletter,Email Newsletter - Community Spotlight (Summer 2024),125.84,4599,433,80
+689,2026-03-19 00:00:00,Instagram,Instagram - Last Chance Signup (Winter 2026),1606.33,113467,1417,119
+545,2025-07-21 00:00:00,Instagram,Instagram - Sibling Discount Promo (Summer 2025),939.46,72925,993,120
+681,2026-02-07 00:00:00,Direct Mail,Direct Mail - Referral Bonus Drive (Winter 2026),1184.13,4298,164,6
+446,2025-01-09 00:00:00,Email Newsletter,Email Newsletter - Program Highlight (Winter 2025),145.23,6226,618,207
+303,2024-05-22 00:00:00,Direct Mail,Direct Mail - Enrollment Reminder (Spring 2024),N/A,3210,168,20
+335,2024-07-23 00:00:00,Google Ads,Google Ads - Last Chance Signup (Summer 2024),872.53,25004,1030,191
+493,2025-04-15 00:00:00,Instagram,Instagram - Referral Bonus Drive (Spring 2025),911.83,46883,555,47
+351,2024-08-10 00:00:00,Google Ads,Google Ads - Loyalty Appreciation (Summer 2024),332.15,9270,383,37
+359,2024-08-02 00:00:00,Community Partner,Community Partner - New Program Awareness (Summer 2024),138.41,1164,150,26
+412,2024-11-28 00:00:00,Local Print,Local Print - Enrollment Reminder (Fall 2024),448.97,2690,74,3
+553,2025-07-26 00:00:00,Email Newsletter,Email Newsletter - Sibling Discount Promo (Summer 2025),146.16,2716,229,43
+23,2023-02-11 00:00:00,Instagram,Instagram - Season Kickoff (Winter 2023),586.06,33641,714,35
+638,2025-12-03 00:00:00,Instagram,Instagram - Season Kickoff (Fall 2025),626.5,28785,561,23
+292,2024-05-04 00:00:00,Facebook,Facebook - New Program Awareness (Spring 2024),1285.31,65774,1461,129
+3,2023-01-04 00:00:00,Facebook,Facebook - Last Chance Signup (Winter 2023),477.95,24572,438,31
+715,2026-04-19 00:00:00,Email Newsletter,Email Newsletter - Referral Bonus Drive (Spring 2026),63.22,991,54,10
+240,2024-02-06 00:00:00,Instagram,Instagram - Registration Push (Winter 2024),622.03,52897,74105,48
+606,2025-10-23 00:00:00,Google Ads,Google Ads - New Program Awareness (Fall 2025),761.37,27745,1080,210
+673,2026-02-03 00:00:00,Instagram,Instagram - Loyalty Appreciation (Winter 2026),625.32,37133,768,59
+366,2024-09-17 00:00:00,IG,Instagram - Enrollment Reminder (Fall 2024),561.04,27093,354,42
+116,2023-07-01 00:00:00,Instagram,Instagram - Family Weekend Special (Summer 2023),878.02,64872,687,33
+510,2025-05-02 00:00:00,IG,Instagram - Season Kickoff (Spring 2025),753.66,64121,1169,112
+393,2024-10-15 00:00:00,Direct Mail,Direct Mail - Enrollment Reminder (Fall 2024),696.93,3767,167,17
+596,2025-10-19 00:00:00,Facebook,Facebook - Registration Push (Fall 2025),1502.83,79766,861,109
+354,2024-08-17 00:00:00,Google Ads,Google Ads - Sibling Discount Promo (Summer 2024),914.32,28654,1230,296
+66,2023-04-26 00:00:00,Google Ads,Google Ads - New Program Awareness (Spring 2023),559.97,11824,513,58
+52,2023-03-01 00:00:00,Local Print,Local Print - Sibling Discount Promo (Winter 2023),170.13,1192,26,2
+324,2024-06-11 00:00:00,Referral Program,Referral Program - Registration Push (Spring 2024),140.89,654,119,59
+274,2024-04-19 00:00:00,Facebook,Facebook - Early Bird Promo (Spring 2024),784.2,48584,634,91
+712,2026-04-10 00:00:00,Google Ads,Google Ads - New Program Awareness (Spring 2026),1005.17,31259,849,120
+735,2026-05-22 00:00:00,Direct Mail,Direct Mail - Enrollment Reminder (Spring 2026),848.04,3416,176,11
+533,2025-06-07 00:00:00,Google Ads,Google Ads - Program Highlight (Spring 2025),620.64,18149,861,75
+508,2025-05-25 00:00:00,Facebook,Facebook - Program Highlight (Spring 2025),1101.34,64614,1417,189
+694,2026-03-01 00:00:00,Google Ads,Google Ads - Enrollment Reminder (Winter 2026),748.63,18702,921,196
+262,2024-03-02 00:00:00,Google Ads,Google Ads - Loyalty Appreciation (Winter 2024),606.67,16001,846,118
+402,2024-11-03 00:00:00,Instagram,Instagram - New Program Awareness (Fall 2024),521.9,32807,675,60
+472,02-03-2025,Facebook,Facebook - Family Weekend Special (Winter 2025),532.61,29530,555,46
+625,2025-11-25 00:00:00,Email Newsletter,Email Newsletter - Sibling Discount Promo (Fall 2025),121.19,2838,173,33
+465,2025-02-05 00:00:00,Direct Mail,Direct Mail - Early Bird Promo (Winter 2025),1034.5,4963,274,26
+531,2025-06-12 00:00:00,Google Ads,Google Ads - Registration Push (Spring 2025),446.35,11541,494,123
+38,2023-03-01 00:00:00,Facebook,Facebook - Community Spotlight (Winter 2023),712.85,45023,868,102
+98,2023-06-03 00:00:00,Instagram,Instagram - Registration Push (Spring 2023),-1229.44,74918,1105,121
+203,2023-12-06 00:00:00,Instagram,Instagram - Early Bird Promo (Fall 2023),672.04,33511,407,53
+150,2023-09-26 00:00:00,Instagram,Instagram - New Program Awareness (Fall 2023),450.52,24783,443,39
+448,2025-01-02 00:00:00,Local Print,Local Print - Referral Bonus Drive (Winter 2025),166.66,835,25,0
+192,2023-11-16 00:00:00,Google Ads,Google Ads - Last Chance Signup (Fall 2023),565.38,21611,856,169
+527,2025-06-22 00:00:00,Instagram,Instagram - Program Highlight (Spring 2025),440.23,29114,644,50
+460,2025-02-07 00:00:00,Google Ads,Google Ads - Loyalty Appreciation (Winter 2025),651.92,25903,1801,365
+55,2023-04-22 00:00:00,Facebook,Facebook - Loyalty Appreciation (Spring 2023),471.77,27224,473,47
+424,2024-12-01 00:00:00,Google Ads,Google Ads - Community Spotlight (Fall 2024),564.96,11909,588,62
+683,2026-02-17 00:00:00,Community Partner,Community Partner - Last Chance Signup (Winter 2026),252.18,1926,215,29
+47,2023-03-18 00:00:00,Google Ads,Google Ads - Last Chance Signup (Winter 2023),274.9,5669,303,48
+400,2024-11-03 00:00:00,Facebook,Facebook - Community Spotlight (Fall 2024),651.17,32985,605,33
+653,2026-01-04 00:00:00,Instagram,Instagram - Early Bird Promo (Winter 2026),700.94,41403,515,42
+390,2024-10-08 00:00:00,Google Ads,Google Ads - Program Highlight (Fall 2024),473.54,14453,770,87
+723,2026-05-28 00:00:00,Facebook,Facebook - Registration Push (Spring 2026),1104.64,60520,906,70
+133,2023-08-25 00:00:00,Instagram,Instagram - Referral Bonus Drive (Summer 2023),466.93,23824,358,25
+223,2024-01-24 00:00:00,Instagram,Instagram - Family Weekend Special (Winter 2024),514.41,26146,364,46
+245,2024-02-23 00:00:00,Google Ads,Google Ads - Season Kickoff (Winter 2024),430.72,12178,439,53
+419,2024-12-26 00:00:00,Instagram,Instagram - New Program Awareness (Fall 2024),817.58,69513,1039,207
+415,2024-12-02 00:00:00,Facebook,Facebook - Sibling Discount Promo (Fall 2024),1015.89,47350,650,61
+49,2023-03-26 00:00:00,Email Newsletter,Email Newsletter - Registration Push (Winter 2023),81.81,2009,181,39
+135,2023-08-23 00:00:00,Google Ads,Google Ads - Last Chance Signup (Summer 2023),704.68,16269,1067,264
+237,2024-02-27 00:00:00,Facebook,Facebook - New Program Awareness (Winter 2024),432.23,20400,279,33
+194,2023-11-16 00:00:00,Email Newsletter,Email Newsletter - Referral Bonus Drive (Fall 2023),96.53,2758,176,38
+763,2026-07-13 00:00:00,Instagram,Instagram - Last Chance Signup (Summer 2026),609.37,34359,491,33
+654,2026-01-15 00:00:00,Instagram,Instagram - Early Bird Promo (Winter 2026),1118.09,72398,1881,175
+728,2026-05-19 00:00:00,Instagram,Instagram - Family Weekend Special (Spring 2026),1415.54,71999,1655,123
+56,2023-04-16 00:00:00,Facebook,Facebook - Enrollment Reminder (Spring 2023),1247.95,60037,953,42
+273,2024-04-06 00:00:00,Facebook,Facebook - Sibling Discount Promo (Spring 2024),1016.15,62220,1290,82
+686,2026-03-14 00:00:00,Facebook,Facebook - Community Spotlight (Winter 2026),525.63,32890,566,64
+142,2023-08-15 00:00:00,Local Print,Local Print - Open House Promo (Summer 2023),188.64,1077,31,6
+582,2025-09-13 00:00:00,Instagram,Instagram - Family Weekend Special (Fall 2025),1179.8,77453,1424,91
+676,2026-02-12 00:00:00,Google Ads,Google Ads - Open House Promo (Winter 2026),512.66,19733,611,80
+189,2023-11-11 00:00:00,Google Ads,Google Ads - Family Weekend Special (Fall 2023),360.79,11031,339,48
+363,2024-09-24 00:00:00,Facebook,Facebook - Early Bird Promo (Fall 2024),467.1,23649,525,33
+121,2023-07-03 00:00:00,Email Newsletter,Email Newsletter - Early Bird Promo (Summer 2023),96.83,2065,211,65
+109,2023-07-13 00:00:00,Facebook,Facebook - Community Spotlight (Summer 2023),955.38,51214,748,89
+692,2026-03-24 00:00:00,Instagram,Instagram - Season Kickoff (Winter 2026),710.15,33739,826,49
+598,2025-10-06 00:00:00,Facebook,Facebook - Open House Promo (Fall 2025),1269.01,67232,1082,130
+473,2025-03-05 00:00:00,Instagram,Instagram - Program Highlight (Winter 2025),1581.34,122559,2522,192
+593,2025-09-24 00:00:00,Community Partner,Community Partner - Program Highlight (Fall 2025),179.19,1201,171,43
+478,2025-03-24 00:00:00,Google Ads,Google Ads - Loyalty Appreciation (Winter 2025),559.89,15255,907,209
+418,2024-12-13 00:00:00,Facebook,Facebook - Loyalty Appreciation (Fall 2024),952.81,46208,1089,207
+206,2023-12-20 00:00:00,Instagram,Instagram - New Program Awareness (Fall 2023),817.92,54667,604,72
+368,2024-09-20 00:00:00,Instagram,Instagram - Referral Bonus Drive (Fall 2024),793.76,30760,499,34
+4,2023-01-21 00:00:00,Facebook,Facebook - Family Weekend Special (Winter 2023),514.29,29452,467,58
+59,2023-04-20 00:00:00,Instagram,Instagram - Sibling Discount Promo (Spring 2023),452.97,24293,244,23
+224,2024-01-17 00:00:00,Instagram,Instagram - Referral Bonus Drive (Winter 2024),429.95,34119,486,34
+334,2024-07-04 00:00:00,Google Ads,Google Ads - Open House Promo (Summer 2024),525.9,12618,394,58
+102,2023-06-08 00:00:00,Google Ads,Google Ads - Registration Push (Spring 2023),653.84,21468,1113,125
+222,2024-01-09 00:00:00,INSTAGRAM,Instagram - Program Highlight (Winter 2024),1112.16,67806,1537,208
+272,2024-04-11 00:00:00,Facebook,Facebook - Early Bird Promo (Spring 2024),775.98,40486,553,42
+380,2024-10-07 00:00:00,Facebook,Facebook - Enrollment Reminder (Fall 2024),1389.58,81431,2324,241
+53,2023-03-05 00:00:00,Community Partner,Community Partner - New Program Awareness (Winter 2023),241.51,1627,206,35
+18,2023-01-10 00:00:00,Referral Program,Referral Program - Last Chance Signup (Winter 2023),61.48,402,87,31
+156,2023-09-23 00:00:00,Google Ads,Google Ads - Open House Promo (Fall 2023),714.71,20598,977,83
+528,2025-06-24 00:00:00,Instagram,Instagram - Early Bird Promo (Spring 2025),1034.76,73487,1140,93
+249,2024-02-19 00:00:00,Direct Mail,Direct Mail - Family Weekend Special (Winter 2024),818.65,4093,140,13
+250,2024-02-01 00:00:00,Local Print,Local Print - Season Kickoff (Winter 2024),397.97,2413,83,3
+639,2025-12-07 00:00:00,Google Ads,Google Ads - Last Chance Signup (Fall 2025),886.89,26600,1263,131
+666,2026-01-16 00:00:00,Referral Program,Referral Program - Open House Promo (Winter 2026),294.76,1138,224,53
+31,2023-02-14 00:00:00,Email Newsletter,Email Newsletter - New Program Awareness (Winter 2023),58.59,1280,137,48
+753,2026-06-21 00:00:00,Direct Mail,Direct Mail - Early Bird Promo (Spring 2026),925.69,3275,201,6
+118,2023-07-17 00:00:00,Google Ads,Google Ads - Early Bird Promo (Summer 2023),631.93,18219,710,108
+751,2026-06-27 00:00:00,Email Newsletter,Email Newsletter - Open House Promo (Spring 2026),123.53,3013,287,46
+117,2023-07-09 00:00:00,Google Ads,Google Ads - Open House Promo (Summer 2023),647.88,19803,927,259
+306,2024-05-02 00:00:00,Referral Program,Referral Program - Sibling Discount Promo (Spring 2024),182.23,897,142,82
+586,2025-09-15 00:00:00,Google Ads,Google Ads - Family Weekend Special (Fall 2025),340.49,9349,487,110
+28,2023-02-27 00:00:00,Google Ads,Google Ads - Registration Push (Winter 2023),789.24,20548,1371,217
+488,2025-04-25 00:00:00,Facebook,Facebook - Family Weekend Special (Spring 2025),1185.22,67339,1348,113
+201,2023-12-19 00:00:00,Facebook,Facebook - Referral Bonus Drive (Fall 2023),669.74,42813,685,104
+709,2026-04-08 00:00:00,Instagram,Instagram - Last Chance Signup (Spring 2026),1174,67470,956,51
+707,2026-04-18 00:00:00,Instagram,Instagram - Loyalty Appreciation (Spring 2026),1809.01,120352,1640,79
+624,2025-11-08 00:00:00,Google Ads,Google Ads - Community Spotlight (Fall 2025),389.51,8991,517,74
+631,2025-12-14 00:00:00,Facebook,Facebook - Open House Promo (Fall 2025),1612.94,76275,1290,106
+281,2024-04-13 00:00:00,Google Ads,Google Ads - Last Chance Signup (Spring 2024),989.98,20888,929,119
+742,2026-06-27 00:00:00,Facebook,Facebook - Community Spotlight (Spring 2026),1550.74,111366,2185,148
+627,2025-11-11 00:00:00,Direct Mail,Direct Mail - Season Kickoff (Fall 2025),997.73,4694,412,21
+621,2025-11-21 00:00:00,Google Ads,Google Ads - Referral Bonus Drive (Fall 2025),1024.95,26275,1348,314
+24,2023-02-20 00:00:00,Instagram,Instagram - Last Chance Signup (Winter 2023),551.7,39813,449,66
+474,2025-03-04 00:00:00,Instagram,Instagram - Early Bird Promo (Winter 2025),1152.07,80800,1140,64
+471,2025-03-24 00:00:00,Facebook,Facebook - Last Chance Signup (Winter 2025),917.56,32561,691,51
+155,2023-09-25 00:00:00,Google Ads,Google Ads - Referral Bonus Drive (Fall 2023),621.46,24380,2075,269
+674,2026-02-15 00:00:00,Instagram,Instagram - Loyalty Appreciation (Winter 2026),496.53,38712,453,37
+569,2025-08-08 00:00:00,Google Ads,Google Ads - Early Bird Promo (Summer 2025),357.62,11308,750,135
+615,2025-11-12 00:00:00,Facebook,Facebook - New Program Awareness (Fall 2025),930.11,48688,683,49
+656,2026-01-01 00:00:00,Instagram,Instagram - New Program Awareness (Winter 2026),1428.05,88641,1180,47
+410,2024-11-02 00:00:00,Email Newsletter,Email Newsletter - New Program Awareness (Fall 2024),123.47,2888,143,49
+645,2025-12-19 00:00:00,Direct Mail,Direct Mail - Community Spotlight (Fall 2025),1135.83,4378,255,17
+263,2024-03-18 00:00:00,Google Ads,Google Ads - Referral Bonus Drive (Winter 2024),247.45,8533,370,44
+83,2023-05-26 00:00:00,Google Ads,Google Ads - Family Weekend Special (Spring 2023),233.91,6496,334,55
+425,2024-12-15 00:00:00,Google Ads,Google Ads - Sibling Discount Promo (Fall 2024),489.3,14460,424,47
+386,2024-10-22 00:00:00,Instagram,Instagram - Open House Promo (Fall 2024),1096.4,57781,1240,2004
+39,2023-03-13 00:00:00,Facebook,Facebook - Community Spotlight (Winter 2023),505.46,26504,464,43
+360,2024-08-16 00:00:00,Referral Program,Referral Program - Enrollment Reminder (Summer 2024),269.53,1075,169,70
+11,2023-01-01 00:00:00,Google Ads,Google Ads - Season Kickoff (Winter 2023),289.5,7780,351,46
+361,2024-09-20 00:00:00,Facebook,Facebook - Registration Push (Fall 2024),800.43,48389,898,117
+33,2023-02-17 00:00:00,Direct Mail,Direct Mail - New Program Awareness (Winter 2023),527.1,1976,101,16
+413,2024-11-17 00:00:00,Community Partner,Community Partner - Referral Bonus Drive (Fall 2024),202.16,2031,180,34
+532,2025-06-12 00:00:00,Google Ads,Google Ads - Sibling Discount Promo (Spring 2025),721.93,21707,957,138
+282,2024-04-27 00:00:00,Google Ads,Google Ads - Community Spotlight (Spring 2024),698.46,32011,1428,258
+687,2026-03-12 00:00:00,Facebook,Facebook - Family Weekend Special (Winter 2026),1278.57,70016,875,75
+758,2026-07-05 00:00:00,Facebook,Facebook - Registration Push (Summer 2026),813.47,52498,878,63
+427,2024-12-27 00:00:00,Email Newsletter,Email Newsletter - Open House Promo (Fall 2024),103.71,2033,131,33
+501,2025-04-08 00:00:00,Direct Mail,Direct Mail - Open House Promo (Spring 2025),469.19,2794,135,14
+516,2025-05-21 00:00:00,Google Ads,Google Ads - Enrollment Reminder (Spring 2025),798.05,22009,1057,81
+378,2024-09-04 00:00:00,Referral Program,Referral Program - Open House Promo (Fall 2024),161.09,609,128,34
+90,2023-05-10 00:00:00,Referral Program,Referral Program - Sibling Discount Promo (Spring 2023),224.78,1174,124,28
+214,2023-12-06 00:00:00,Local Print,Local Print - Loyalty Appreciation (Fall 2023),318.49,1484,29,1
+134,2023-08-13 00:00:00,Instagram,Instagram - Program Highlight (Summer 2023),409.94,28194,322,25
+529,2025-06-28 00:00:00,Instagram,Instagram - Enrollment Reminder (Spring 2025),620.95,33418,540,54
+8,2023-01-18 00:00:00,Instagram,Instagram - Referral Bonus Drive (Winter 2023),566.97,33684,499,48
+430,2024-12-05 00:00:00,Local Print,Local Print - Sibling Discount Promo (Fall 2024),475.61,2590,86,6
+610,2025-10-03 00:00:00,Local Print,Local Print - Program Highlight (Fall 2025),619.38,3583,74,5
+188,2023-11-27 00:00:00,Instagram,Instagram - Program Highlight (Fall 2023),280.04,18661,365,39
+123,2023-07-17 00:00:00,Direct Mail,Direct Mail - Program Highlight (Summer 2023),808.88,3524,158,6
+41,2023-03-02 00:00:00,instagram,Instagram - Registration Push (Winter 2023),478.05,20765,291,43
+305,2024-05-01 00:00:00,Community Partner,Community Partner - Loyalty Appreciation (Spring 2024),232.17,1932,206,65
+682,2026-02-25 00:00:00,Local Print,Local Print - Registration Push (Winter 2026),390.1,2303,93,11
+423,2024-12-17 00:00:00,Google Ads,Google Ads - Early Bird Promo (Fall 2024),904.97,31928,1607,220
+173,2023-10-09 00:00:00,Google Ads,Google Ads - Program Highlight (Fall 2023),575.7,14573,730,113
+285,2024-04-04 00:00:00,DIRECT MAIL,Direct Mail - Season Kickoff (Spring 2024),568.52,2485,72,12
+691,2026-03-11 00:00:00,Instagram,Instagram - Referral Bonus Drive (Winter 2026),885.9,75718,1483,98
+241,2024-02-12 00:00:00,Instagram,Instagram - Season Kickoff (Winter 2024),654.26,41963,625,52
+684,2026-02-23 00:00:00,Referral Program,Referral Program - Season Kickoff (Winter 2026),192.98,1494,420,137
+770,2026-07-25 00:00:00,Email Newsletter,Email Newsletter - Community Spotlight (Summer 2026),107.75,2730,315,60
+438,2025-01-14 00:00:00,Instagram,Instagram - Community Spotlight (Winter 2025),1087.29,76502,955,76
+548,2025-07-26 00:00:00,Instagram,Instagram - Registration Push (Summer 2025),537.56,41101,1156,73
+246,2024-02-22 00:00:00,Google Ads,Google Ads - Open House Promo (Winter 2024),746.76,14259,425,54
+57,2023-04-17 00:00:00,Facebook,Facebook - Early Bird Promo (Spring 2023),373.12,27717,671,61
+358,2024-08-01 00:00:00,Local Print,Local Print - Early Bird Promo (Summer 2024),331.03,1960,87,5
+72,2023-04-19 00:00:00,Referral Program,Referral Program - Program Highlight (Spring 2023),82.6,359,57,17
+773,2026-07-19 00:00:00,Community Partner,Community Partner - Loyalty Appreciation (Summer 2026),707.08,3878,432,122
+146,2023/09/25,Facebook,Facebook - Community Spotlight (Fall 2023),483.39,18365,328,38
+91,2023-06-26 00:00:00,Facebook,Facebook - Sibling Discount Promo (Spring 2023),828.77,89774,2162,326
+167,2023-10-04 00:00:00,Instagram,Instagram - Registration Push (Fall 2023),555.1,25169,329,22
+760,2026-07-05 00:00:00,Facebook,Facebook - Referral Bonus Drive (Summer 2026),1271.1,71471,1368,93
+171,2023-10-07 00:00:00,Google Ads,Google Ads - Enrollment Reminder (Fall 2023),652.3,16726,616,111
+311,2024-06-09 00:00:00,Instagram,Instagram - Registration Push (Spring 2024),805.78,42343,696,84
+94,2023-06-20 00:00:00,Facebook,Facebook - Family Weekend Special (Spring 2023),1124.51,57284,1371,124
+483,2025-03-11 00:00:00,Direct Mail,Direct Mail - Referral Bonus Drive (Winter 2025),510.48,2056,93,8
+736,2026-05-25 00:00:00,Local Print,Local Print - Open House Promo (Spring 2026),342.98,2595,96,15
+244,2024-02-17 00:00:00,Google Ads,Google Ads - Sibling Discount Promo (Winter 2024),338.3,9837,435,41
+88,2023-05-04 00:00:00,Local Print,Local Print - Loyalty Appreciation (Spring 2023),297.91,1649,46,6
+215,2023-12-17 00:00:00,Community Partner,Community Partner - Early Bird Promo (Fall 2023),263.77,1425,180,32
+345,2024-08-13 00:00:00,Facebook,Facebook - Family Weekend Special (Summer 2024),896.18,39401,643,73
+174,2023-10-12 00:00:00,Google Ads,Google Ads - New Program Awareness (Fall 2023),428.34,16234,940,213
+617,2025-11-21 00:00:00,Instagram,Instagram - Sibling Discount Promo (Fall 2025),738.12,52124,1064,67
+292,2024-05-04 00:00:00,Facebook,Facebook - New Program Awareness (Spring 2024),1285.31,65774,1461,129
+602,2025-10-05 00:00:00,Instagram,Instagram - Early Bird Promo (Fall 2025),474,27591,420,52
+119,2023-07-16 00:00:00,Google Ads,Google Ads - Enrollment Reminder (Summer 2023),485.72,15502,914,328
+120,2023-07-26 00:00:00,Google Ads,Google Ads - New Program Awareness (Summer 2023),389.95,13370,722,99
+512,2025-05-14 00:00:00,Instagram,Instagram - Early Bird Promo (Spring 2025),722.69,59012,1732,111
+464,2025-02-22 00:00:00,Email Newsletter,Email Newsletter - Last Chance Signup (Winter 2025),139.38,2630,425,90
+635,2025-12-01 00:00:00,Instagram,Instagram - Open House Promo (Fall 2025),882.7,53814,769,63
+558,2025-07-19 00:00:00,Referral Program,Referral Program - Referral Bonus Drive (Summer 2025),253.8,1426,204,96
+443,2025-01-20 00:00:00,Google Ads,Google Ads - Season Kickoff (Winter 2025),454.97,10315,523,70
+163,2023-10-04 00:00:00,Facebook,Facebook - Open House Promo (Fall 2023),353.42,16128,324,38
+321,2024-06-17 00:00:00,Direct Mail,Direct Mail - Early Bird Promo (Spring 2024),487.34,2133,137,3
+115,2023-07-17 00:00:00,Instagram,Instagram - Sibling Discount Promo (Summer 2023),841.42,55684,1107,125
+159,2023-09-10 00:00:00,Direct Mail,Direct Mail - Last Chance Signup (Fall 2023),412.57,1684,113,16
+151,2023-09-11 00:00:00,Instagram,Instagram - Enrollment Reminder (Fall 2023),626.99,32793,664,66
+388,2024-10-24 00:00:00,Google Ads,Google Ads - Last Chance Signup (Fall 2024),766.68,21824,529,80
+643,12/10/2025,Email Newsletter,Email Newsletter - Season Kickoff (Fall 2025),154.65,2341,337,45
+579,2025-09-18 00:00:00,Facebook,Facebook - Family Weekend Special (Fall 2025),718.22,30510,541,83
+369,2024-09-13 00:00:00,Google Ads,Google Ads - Referral Bonus Drive (Fall 2024),498.79,16455,935,113
+32,2023-02-14 00:00:00,Email Newsletter,Email Newsletter - Referral Bonus Drive (Winter 2023),141.61,2479,220,82
+572,2025-08-21 00:00:00,Email Newsletter,Email Newsletter - Registration Push (Summer 2025),65.2,1767,158,28
+21,2023-02-22 00:00:00,Facebook,Facebook - New Program Awareness (Winter 2023),503.93,27316,324,29
+114,2023-07-24 00:00:00,Instagram,Instagram - Season Kickoff (Summer 2023),406.86,25461,415,30
+675,2026-02-11 00:00:00,Google Ads,Google Ads - Family Weekend Special (Winter 2026),1455.81,52455,2713,452
+1,2023-01-22 00:00:00,Facebook,Facebook - New Program Awareness (Winter 2023),315.08,16242,255,22
+391,2024-10-04 00:00:00,Email Newsletter,Email Newsletter - New Program Awareness (Fall 2024),106.39,2776,246,88
+663,2026-01-10 00:00:00,Direct Mail,Direct Mail - Referral Bonus Drive (Winter 2026),621.07,2487,126,17
+505,2025-05-16 00:00:00,Facebook,Facebook - Early Bird Promo (Spring 2025),996.83,58875,1034,109
+703,2026-04-08 00:00:00,Facebook,Facebook - Loyalty Appreciation (Spring 2026),1210.88,73099,1037,52
+519,2025-05-11 00:00:00,Direct Mail,Direct Mail - Sibling Discount Promo (Spring 2025),867,3902,193,28
+259,2024-03-05 00:00:00,instagram,Instagram - Referral Bonus Drive (Winter 2024),505.76,24128,405,34
+754,2026-06-18 00:00:00,Local Print,Local Print - New Program Awareness (Spring 2026),178.19,824,30,0
+315,2024-06-17 00:00:00,Google Ads,Google Ads - Loyalty Appreciation (Spring 2024),793.53,37680,1366,92
+661,2026-01-23 00:00:00,Email Newsletter,Email Newsletter - Community Spotlight (Winter 2026),70.22,1753,93,39
+136,2023-08-06 00:00:00,Google Ads,Google Ads - New Program Awareness (Summer 2023),477.87,12029,404,28
+710,2026-04-11 00:00:00,Instagram,Instagram - Referral Bonus Drive (Spring 2026),617.65,21380,415,25
+5,2023-01-25 00:00:00,Instagram,Instagram - Loyalty Appreciation (Winter 2023),730.06,53434,479,53
+432,2024-12-25 00:00:00,Referral Program,Referral Program - Early Bird Promo (Fall 2024),254.82,969,103,34
+325,2024-07-21 00:00:00,Facebook,Facebook - Registration Push (Summer 2024),359.29,21657,341,24
+331,2024-07-13 00:00:00,Instagram,Instagram - Enrollment Reminder (Summer 2024),1115.81,81691,963,121
+626,2025-11-19 00:00:00,Email Newsletter,Email Newsletter - Registration Push (Fall 2025),88.6,2007,133,21
+340,2024-07-02 00:00:00,Local Print,Local Print - Sibling Discount Promo (Summer 2024),458.62,3658,130,7
+298,2024-05-26 00:00:00,google ads,Google Ads - Program Highlight (Spring 2024),307.63,9752,264,38
+81,2023-05-01 00:00:00,Google Ads,Google Ads - Season Kickoff (Spring 2023),407.66,12920,636,106
+665,2026-01-20 00:00:00,Community Partner,Community Partner - New Program Awareness (Winter 2026),316.74,2690,231,71
+27,2023-02-02 00:00:00,Google Ads,Google Ads - Community Spotlight (Winter 2023),460.3,11922,376,58
+499,2025-04-25 00:00:00,Email Newsletter,Email Newsletter - Program Highlight (Spring 2025),70.91,1848,111,14
+217,2024-01-18 00:00:00,Facebook,Facebook - Last Chance Signup (Winter 2024),791.79,34068,584,146
+581,2025-09-22 00:00:00,Instagram,Instagram - Sibling Discount Promo (Fall 2025),1146.11,73048,1064,114
+344,2024-08-24 00:00:00,Facebook,Facebook - Enrollment Reminder (Summer 2024),754.04,56197,1205,112
+442,2025-01-06 00:00:00,Google Ads,Google Ads - Loyalty Appreciation (Winter 2025),,28697,710,135
+455,2025-02-09 00:00:00,Instagram,Instagram - Program Highlight (Winter 2025),765.18,48388,448,27
+365,2024-09-09 00:00:00,Instagram,Instagram - Loyalty Appreciation (Fall 2024),458.53,39339,630,32
+450,2025-01-10 00:00:00,Referral Program,Referral Program - Referral Bonus Drive (Winter 2025),145.63,592,76,8
+148,2023-09-14 00:00:00,Facebook,Facebook - Registration Push (Fall 2023),968.81,62232,1271,204
+15,2023-01-07 00:00:00,Direct Mail,Direct Mail - Registration Push (Winter 2023),541,2053,105,7
+175,2023-10-16 00:00:00,Email Newsletter,Email Newsletter - Enrollment Reminder (Fall 2023),107.05,2340,258,120
+87,2023-05-21 00:00:00,Direct Mail,Direct Mail - Enrollment Reminder (Spring 2023),631.27,3288,98,5
+371,2024-09-12 00:00:00,Google Ads,Google Ads - New Program Awareness (Fall 2024),429.25,17973,926,123
+166,2023-10-04 00:00:00,Facebook,Facebook - Registration Push (Fall 2023),882.54,38886,654,113
+688,2026-03-07 00:00:00,Facebook,Facebook - Program Highlight (Winter 2026),801.22,51251,1618,111
+336,2024-07-12 00:00:00,Google Ads,Google Ads - Last Chance Signup (Summer 2024),522.02,14549,672,109
+60,2023-04-05 00:00:00,Instagram,Instagram - Enrollment Reminder (Spring 2023),305.61,21094,339,35
+677,2026-02-11 00:00:00,Google Ads,Google Ads - Enrollment Reminder (Winter 2026),669.08,15256,845,76
+485,2025-03-02 00:00:00,Community Partner,Community Partner - Sibling Discount Promo (Winter 2025),420.91,3954,503,90
+165,2023-10-21 00:00:00,Facebook,Facebook - Season Kickoff (Fall 2023),302.36,14139,281,21
+355,2024-08-12 00:00:00,Email Newsletter,Email Newsletter - Open House Promo (Summer 2024),218.79,6037,465,106
+466,2025-02-05 00:00:00,Local Print,Local Print - Community Spotlight (Winter 2025),227.87,985,31,0
+293,2024-05-19 00:00:00,Instagram,Instagram - Family Weekend Special (Spring 2024),1233.69,78611,874,124
+42,2023-03-25 00:00:00,Instagram,Instagram - Referral Bonus Drive (Winter 2023),967.89,53718,764,72
+362,2024-09-11 00:00:00,Facebook,Facebook - Early Bird Promo (Fall 2024),1288.57,54329,885,49
+330,2024-07-02 00:00:00,Instagram,Instagram - Early Bird Promo (Summer 2024),1197.81,63475,2203,137
+660,2026-01-11 00:00:00,Google Ads,Google Ads - Family Weekend Special (Winter 2026),706.82,16857,981,168
+80,2023-05-04 00:00:00,Instagram,Instagram - Last Chance Signup (Spring 2023),771.05,33764,1046,161
+550,2025-07-26 00:00:00,Google Ads,Google Ads - Community Spotlight (Summer 2025),252.21,9156,812,68
+29,2023-02-08 00:00:00,Google Ads,Google Ads - Loyalty Appreciation (Winter 2023),246.85,7115,232,35
+426,2024-12-25 00:00:00,Google Ads,Google Ads - New Program Awareness (Fall 2024),800,16265,695,153
+749,2026-06-01 00:00:00,Google Ads,Google Ads - Program Highlight (Spring 2026),1032.65,31249,1264,180
+734,2026-05-20 00:00:00,Email Newsletter,Email Newsletter - New Program Awareness (Spring 2026),195.25,4716,495,69
+603,2025-10-08 00:00:00,Google Ads,Google Ads - Community Spotlight (Fall 2025),439.35,12170,415,125
+500,2025-04-18 00:00:00,Email Newsletter,Email Newsletter - Early Bird Promo (Spring 2025),95.88,1819,174,31
+494,2025-04-02 00:00:00,Instagram,Instagram - Community Spotlight (Spring 2025),1013.35,60072,820,63
+379,2024-10-07 00:00:00,Facebook,Facebook - Community Spotlight (Fall 2024),836.82,41275,530,63
+255,2024-03-04 00:00:00,Facebook,Facebook - New Program Awareness (Winter 2024),333.31,16693,450,52
+509,2025-05-13 00:00:00,Instagram,Instagram - Enrollment Reminder (Spring 2025),459.31,27703,393,25
+766,2026-07-08 00:00:00,Google Ads,Google Ads - Referral Bonus Drive (Summer 2026),1092.35,45665,1752,237
+384,2024-10-26 00:00:00,Instagram,Instagram - New Program Awareness (Fall 2024),1077.49,46517,735,39
+314,2024-06-02 00:00:00,Instagram,Instagram - Referral Bonus Drive (Spring 2024),302.19,24706,275,15
+85,2023-05-04 00:00:00,Email Newsletter,Email Newsletter - Sibling Discount Promo (Spring 2023),77.49,1555,111,27
+63,2023-04-09 00:00:00,Google Ads,Google Ads - New Program Awareness (Spring 2023),508.88,13181,656,145
+762,2026-07-18 00:00:00,Instagram,Instagram - Registration Push (Summer 2026),777.45,49944,514,26
+137,2023-08-17 00:00:00,Google Ads,Google Ads - New Program Awareness (Summer 2023),569.26,19987,814,122
+112,2023-07-06 00:00:00,Facebook,Facebook - Loyalty Appreciation (Summer 2023),348.56,16453,321,22
+195,2023-11-19 00:00:00,Direct Mail,Direct Mail - New Program Awareness (Fall 2023),818.36,3895,194,22
+341,2024-07-04 00:00:00,Community Partner,Community Partner - New Program Awareness (Summer 2024),484.21,4010,435,133
+179,2023-10-18 00:00:00,Community Partner,Community Partner - Program Highlight (Fall 2023),350.65,2513,275,105
+44,2023-03-16 00:00:00,Instagram,Instagram - Season Kickoff (Winter 2023),842.18,26919,281,27
+571,2025-08-23 00:00:00,Email Newsletter,Email Newsletter - Season Kickoff (Summer 2025),134.8,3209,162,48
+348,2024-08-17 00:00:00,Instagram,Instagram - Loyalty Appreciation (Summer 2024),398.96,22852,344,35
+657,2026-01-17 00:00:00,Google Ads,Google Ads - New Program Awareness (Winter 2026),474.74,9360,395,81
+456,2025-02-04 00:00:00,Instagram,Instagram - Enrollment Reminder (Winter 2025),547.52,35039,733,55
+294,2024-05-15 00:00:00,Instagram,Instagram - Sibling Discount Promo (Spring 2024),647.46,32397,722,108
+130,2023-08-18 00:00:00,Facebook,Facebook - Family Weekend Special (Summer 2023),528.44,27036,427,50
+708,2026-04-26 00:00:00,Instagram,Instagram - Open House Promo (Spring 2026),1257.28,91094,1045,73
+774,2026-07-03 00:00:00,Referral Program,Referral Program - Enrollment Reminder (Summer 2026),372.59,2424,392,194
+219,2024-01-07 00:00:00,Facebook,Facebook - Last Chance Signup (Winter 2024),292.39,18423,251,30
+97,2023-06-28 00:00:00,Instagram,Instagram - Last Chance Signup (Spring 2023),662.77,35744,591,65
+125,2023-07-24 00:00:00,Community Partner,Community Partner - Community Spotlight (Summer 2023),135.92,985,95,34
+744,2026-06-01 00:00:00,Instagram,Instagram - Season Kickoff (Spring 2026),1379.54,74253,1044,57
+227,2024-01-08 00:00:00,Google Ads,Google Ads - Enrollment Reminder (Winter 2024),424.63,9668,544,93
+178,2023-10-18 00:00:00,Local Print,Local Print - Family Weekend Special (Fall 2023),200.03,1274,42,3
+269,2024-03-07 00:00:00,Community Partner,Community Partner - Referral Bonus Drive (Winter 2024),401.63,2592,514,93
+756,2026-06-18 00:00:00,Referral Program,Referral Program - Community Spotlight (Spring 2026),402.47,2765,411,142
+398,2024-11-18 00:00:00,Facebook,Facebook - New Program Awareness (Fall 2024),784.08,36136,578,48
+743,2026-06-22 00:00:00,Instagram,Instagram - Season Kickoff (Spring 2026),1280.04,123355,172747,67
+504,2025-04-27 00:00:00,Referral Program,Referral Program - Last Chance Signup (Spring 2025),269.72,1255,146,59
+104,2023-06-28 00:00:00,Email Newsletter,Email Newsletter - New Program Awareness (Spring 2023),48.83,1118,114,49
+82,2023-05-27 00:00:00,Google Ads,Google Ads - New Program Awareness (Spring 2023),823.08,28529,1036,299
+667,2026-02-09 00:00:00,Facebook,Facebook - Last Chance Signup (Winter 2026),590.13,48062,494,30
+543,2025-07-04 00:00:00,Facebook,Facebook - Referral Bonus Drive (Summer 2025),628.56,35670,378,27
+459,2025-02-26 00:00:00,Google Ads,Google Ads - Family Weekend Special (Winter 2025),534.46,14001,564,53
+208,2023-12-10 00:00:00,Google Ads,Google Ads - Family Weekend Special (Fall 2023),351.08,12113,556,56
+373,2024-09-01 00:00:00,Email Newsletter,Email Newsletter - Registration Push (Fall 2024),173.68,3167,282,87
+265,2024-03-13 00:00:00,Email Newsletter,Email Newsletter - Community Spotlight (Winter 2024),177.25,3338,260,53
+502,2025-04-27 00:00:00,Local Print,Local Print - Open House Promo (Spring 2025),216.35,1644,55,1
+338,2024-07-02 00:00:00,Email Newsletter,Email Newsletter - Open House Promo (Summer 2024),71.81,1277,132,43
+383,2024-10-27 00:00:00,Instagram,Instagram - Community Spotlight (Fall 2024),507.89,34331,477,34
+228,2024-01-05 00:00:00,Google Ads,Google Ads - Last Chance Signup (Winter 2024),448.68,11858,446,92
+690,2026-03-28 00:00:00,Instagram,Instagram - Referral Bonus Drive (Winter 2026),783.23,39018,512,31
+302,2024-05-26 00:00:00,Email Newsletter,Email Newsletter - Season Kickoff (Spring 2024),112.94,2805,268,95
+515,2025-05-17 00:00:00,Google Ads,Google Ads - Loyalty Appreciation (Spring 2025),629.11,22021,970,161
+276,2024-04-25 00:00:00,Instagram,Instagram - Community Spotlight (Spring 2024),526.19,23398,546,37
+127,2023-08-15 00:00:00,Facebook,Facebook - Loyalty Appreciation (Summer 2023),,41165,697,104
+604,2025-10-21 00:00:00,Google Ads,Google Ads - Family Weekend Special (Fall 2025),650.13,17231,784,219
+264,2024-03-23 00:00:00,Google Ads,Google Ads - Sibling Discount Promo (Winter 2024),854.55,25991,1718,157
+716,2026-04-04 00:00:00,Email Newsletter,Email Newsletter - Season Kickoff (Spring 2026),143.49,2738,308,67
+200,2023-12-18 00:00:00,Facebook,Facebook - Family Weekend Special (Fall 2023),491.72,23517,494,48
+254,2024-03-02 00:00:00,Facebook,Facebook - Enrollment Reminder (Winter 2024),773.25,64638,872,145
+172,2023-10-11 00:00:00,Google Ads,Google Ads - Referral Bonus Drive (Fall 2023),698.86,16428,582,105
+238,2024-02-08 00:00:00,Facebook,Facebook - Enrollment Reminder (Winter 2024),662.15,39330,550,38
+695,2026-03-03 00:00:00,Google Ads,Google Ads - Enrollment Reminder (Winter 2026),632.15,23682,1223,210
+37,2023-03-26 00:00:00,Facebook,Facebook - Open House Promo (Winter 2023),599.56,27437,322,38
+140,2023-08-13 00:00:00,Email Newsletter,Email Newsletter - New Program Awareness (Summer 2023),92.33,1303,107,29
+304,2024-05-12 00:00:00,Local Print,Local Print - Program Highlight (Spring 2024),366.25,2310,38,1
+268,2024-03-21 00:00:00,Local Print,Local Print - Season Kickoff (Winter 2024),566.88,3905,131,14
+323,2024-06-05 00:00:00,Community Partner,Community Partner - Program Highlight (Spring 2024),281.63,2113,333,72
+711,2026-04-12 00:00:00,Google Ads,Google Ads - Referral Bonus Drive (Spring 2026),848.94,25823,1815,376
+563,2025-08-27 00:00:00,Instagram,Instagram - Last Chance Signup (Summer 2025),526.32,26808,374,11
+213,2023-12-05 00:00:00,Direct Mail,Direct Mail - Referral Bonus Drive (Fall 2023),545.91,3349,123,10
+385,2024-10-07 00:00:00,Instagram,Instagram - Program Highlight (Fall 2024),620.35,35595,610,33
+469,2025-03-18 00:00:00,Facebook,Facebook - Community Spotlight (Winter 2025),871.28,40406,702,32
+199,2023-12-22 00:00:00,Facebook,Facebook - Last Chance Signup (Fall 2023),582.24,38925,674,64
+406,2024-11-26 00:00:00,Google Ads,Google Ads - Early Bird Promo (Fall 2024),640.96,14476,835,149
+356,2024-08-16 00:00:00,Email Newsletter,Email Newsletter - Early Bird Promo (Summer 2024),105.05,2431,144,45
+583,2025-09-04 00:00:00,Instagram,Instagram - Season Kickoff (Fall 2025),1179.16,51249,741,51
+405,2024-11-20 00:00:00,Google Ads,Google Ads - Community Spotlight (Fall 2024),340.81,9414,513,64
+16,2023-01-14 00:00:00,Local Print,Local Print - Family Weekend Special (Winter 2023),403.08,2269,42,1
+164,2023-10-12 00:00:00,FB,Facebook - Enrollment Reminder (Fall 2023),1070.28,55958,899,66
+619,2025-11-20 00:00:00,Instagram,Instagram - Season Kickoff (Fall 2025),1017.85,57859,993,89
+242,2024-02-16 00:00:00,Instagram,Instagram - Sibling Discount Promo (Winter 2024),584.51,34550,649,37
+343,2024-08-13 00:00:00,Facebook,Facebook - Program Highlight (Summer 2024),412.25,22822,393,43
+387,2024-10-06 00:00:00,Google Ads,Google Ads - Sibling Discount Promo (Fall 2024),681.4,19168,922,136
+671,2026-02-03 00:00:00,Instagram,Instagram - Community Spotlight (Winter 2026),1177.04,94608,1811,126
+207,2023-12-04 00:00:00,Google Ads,Google Ads - Enrollment Reminder (Fall 2023),749.51,39698,1470,192
+296,2024-05-20 00:00:00,Instagram,Instagram - New Program Awareness (Spring 2024),776.34,33621,1032,102
+599,2025-10-23 00:00:00,Instagram,Instagram - Open House Promo (Fall 2025),465.64,30251,496,34
+74,2023-05-01 00:00:00,Facebook,Facebook - Referral Bonus Drive (Spring 2023),411.03,24683,505,44
+105,2023-06-23 00:00:00,Direct Mail,Direct Mail - Family Weekend Special (Spring 2023),426.32,2533,74,9
+554,2025-07-20 00:00:00,Email Newsletter,Email Newsletter - Sibling Discount Promo (Summer 2025),102.32,1607,128,30
+747,2026-06-02 00:00:00,Google Ads,Google Ads - Loyalty Appreciation (Spring 2026),680.41,15454,745,103
+17,2023-01-22 00:00:00,community partner,Community Partner - Last Chance Signup (Winter 2023),311.18,3583,581,105
+440,2025-01-12 00:00:00,Instagram,Instagram - Last Chance Signup (Winter 2025),1004.78,66057,1034,160
+92,2023-06-26 00:00:00,Facebook,Facebook - Last Chance Signup (Spring 2023),270.81,18175,329,31
+89,2023-05-11 00:00:00,Community Partner,Community Partner - Program Highlight (Spring 2023),488.03,4041,511,97
+451,2025-02-04 00:00:00,FACEBOOK,Facebook - Family Weekend Special (Winter 2025),758.06,42256,402,28
+103,2023-06-11 00:00:00,Email Newsletter,Email Newsletter - New Program Awareness (Spring 2023),131.29,3461,296,67
+239,2024-02-14 00:00:00,Instagram,Instagram - Early Bird Promo (Winter 2024),865.73,67881,1111,112
+613,2025-11-19 00:00:00,Facebook,Facebook - Community Spotlight (Fall 2025),1473.82,71503,1207,89
+247,2024-02-10 00:00:00,Email Newsletter,Email Newsletter - New Program Awareness (Winter 2024),84.46,2132,250,420
+557,2025-07-11 00:00:00,Community Partner,Community Partner - New Program Awareness (Summer 2025),264.15,2490,324,43
+158,2023-09-28 00:00:00,Email Newsletter,Email Newsletter - Sibling Discount Promo (Fall 2023),84.71,2512,225,27
+480,2025-03-03 00:00:00,Google Ads,Google Ads - New Program Awareness (Winter 2025),1251.68,32339,1179,180
+659,2026-01-17 00:00:00,Google Ads,Google Ads - Season Kickoff (Winter 2026),927.61,29449,1093,130
+642,2025-12-11 00:00:00,Google Ads,Google Ads - Open House Promo (Fall 2025),324.88,8397,11805,69
+19,2023-02-03 00:00:00,Facebook,Facebook - Community Spotlight (Winter 2023),866.99,47094,977,78
+552,2025-07-03 00:00:00,Google Ads,Google Ads - Last Chance Signup (Summer 2025),676.26,18942,703,120
+122,2023-07-07 00:00:00,Email Newsletter,Email Newsletter - Loyalty Appreciation (Summer 2023),97.05,1876,123,32
+748,2026-06-27 00:00:00,Google Ads,Google Ads - Enrollment Reminder (Spring 2026),784.44,19248,958,156
+275,2024-04-22 00:00:00,Instagram,Instagram - Season Kickoff (Spring 2024),332.22,20935,176,13
+434,2025-01-10 00:00:00,Facebook,Facebook - Last Chance Signup (Winter 2025),796.65,40177,779,51
+699,2026-03-18 00:00:00,Direct Mail,Direct Mail - Program Highlight (Winter 2026),1044.57,3470,247,19
+312,2024-06-18 00:00:00,Instagram,Instagram - Referral Bonus Drive (Spring 2024),571.76,46104,601,70
+591,2025-09-06 00:00:00,Direct Mail,Direct Mail - Program Highlight (Fall 2025),1029.76,4408,252,23
+651,2026-01-21 00:00:00,Facebook,Facebook - Community Spotlight (Winter 2026),679.34,43403,815,25
+547,2025-07-07 00:00:00,Instagram,Instagram - Program Highlight (Summer 2025),588.51,23878,482,54
+182,2023-11-28 00:00:00,Facebook,Facebook - Family Weekend Special (Fall 2023),667.8,24153,415,50
+185,2023-11-01 00:00:00,Instagram,Instagram - Enrollment Reminder (Fall 2023),429.52,24746,718,56
+407,2024-11-11 00:00:00,Google Ads,Google Ads - Program Highlight (Fall 2024),824.35,29518,1167,201
+521,2025-05-26 00:00:00,Community Partner,Community Partner - Sibling Discount Promo (Spring 2025),163.55,1159,152,42
+381,2024-10-04 00:00:00,Facebook,Facebook - Family Weekend Special (Fall 2024),,55299,968,133
+411,2024-11-02 00:00:00,Direct Mail,Direct Mail - Enrollment Reminder (Fall 2024),969.34,4482,313,28
+370,2024-09-21 00:00:00,Google Ads,Google Ads - Loyalty Appreciation (Fall 2024),403.93,13668,752,114
+640,2025-12-16 00:00:00,Google Ads,Google Ads - Sibling Discount Promo (Fall 2025),250.59,9130,469,53
+587,2025-09-05 00:00:00,Google Ads,Google Ads - Loyalty Appreciation (Fall 2025),678.15,27299,1928,283
+79,2023-05-22 00:00:00,Instagram,Instagram - Registration Push (Spring 2023),524.18,36803,573,34
+620,2025-11-05 00:00:00,Instagram,Instagram - Open House Promo (Fall 2025),491.31,25417,436,19
+767,2026-07-17 00:00:00,Google Ads,Google Ads - Last Chance Signup (Summer 2026),687.84,24597,1086,155
+669,2026-02-14 00:00:00,Facebook,Facebook - Program Highlight (Winter 2026),1009.16,68797,990,72
+719,2026-04-21 00:00:00,Community Partner,Community Partner - Last Chance Signup (Spring 2026),470.54,3880,576,80
+417,2024-12-23 00:00:00,Facebook,Facebook - Sibling Discount Promo (Fall 2024),603.86,28189,420,46
+608,2025-10-16 00:00:00,Email Newsletter,Email Newsletter - Last Chance Signup (Fall 2025),171.34,4604,442,123
+562,2025-08-15 00:00:00,Facebook,Facebook - Open House Promo (Summer 2025),1177.51,71326,1284,80
+68,2023-04-26 00:00:00,Email Newsletter,Email Newsletter - Registration Push (Spring 2023),70.78,1991,160,39
+537,2025-06-22 00:00:00,Direct Mail,Direct Mail - New Program Awareness (Spring 2025),771.92,4117,208,15
+78,2023-05-05 00:00:00,Instagram,Instagram - Community Spotlight (Spring 2023),689.93,42588,850,75
+106,2023-06-28 00:00:00,Local Print,Local Print - Family Weekend Special (Spring 2023),185.4,1346,36,6
+289,2024-05-15 00:00:00,Facebook,Facebook - Early Bird Promo (Spring 2024),870.27,53886,1132,216
+607,2025-10-17 00:00:00,Email Newsletter,Email Newsletter - Program Highlight (Fall 2025),82.22,2039,111,29
+560,Aug 15 2025,Facebook,Facebook - Loyalty Appreciation (Summer 2025),1216.18,76095,1401,110
+678,2026-02-27 00:00:00,Google Ads,Google Ads - Referral Bonus Drive (Winter 2026),660.18,18629,896,93
+729,2026-05-27 00:00:00,Google Ads,Google Ads - Registration Push (Spring 2026),697.93,27381,2173,350
+737,2026-05-23 00:00:00,Community Partner,Community Partner - Community Spotlight (Spring 2026),454.47,3791,535,124
+491,2025-04-09 00:00:00,Instagram,Instagram - Open House Promo (Spring 2025),1068.97,61742,882,92
+771,2026-07-26 00:00:00,Direct Mail,Direct Mail - Family Weekend Special (Summer 2026),708.84,2684,97,10
+658,2026-01-24 00:00:00,Google Ads,Google Ads - Referral Bonus Drive (Winter 2026),389.27,12097,751,122
+364,2024-09-18 00:00:00,Facebook,Facebook - New Program Awareness (Fall 2024),495.16,21555,400,34
+70,2023-04-08 00:00:00,Local Print,Local Print - Sibling Discount Promo (Spring 2023),410.73,2376,99,11
+549,2025-07-18 00:00:00,Google Ads,Google Ads - Open House Promo (Summer 2025),306.29,6234,249,30
+161,2023-09-24 00:00:00,Community Partner,Community Partner - Referral Bonus Drive (Fall 2023),264.96,2896,353,61
+12,2023-01-15 00:00:00,Google Ads,Google Ads - Season Kickoff (Winter 2023),330.2,11730,518,102
+145,2023-09-14 00:00:00,FACEBOOK,Facebook - Season Kickoff (Fall 2023),991.28,89637,1635,145
+518,2025-05-09 00:00:00,Email Newsletter,Email Newsletter - Family Weekend Special (Spring 2025),148.27,3701,236,62
+428,2024-12-12 00:00:00,Email Newsletter,Email Newsletter - Open House Promo (Fall 2024),81.39,1677,213,30
+177,2023-10-16 00:00:00,Direct Mail,Direct Mail - Early Bird Promo (Fall 2023),684.12,2465,113,15
+441,2025-01-06 00:00:00,Google Ads,Google Ads - Open House Promo (Winter 2025),726.71,21708,1050,124
+522,2025-05-21 00:00:00,Referral Program,Referral Program - Program Highlight (Spring 2025),106.35,664,98,29
+680,2026-02-21 00:00:00,Email Newsletter,Email Newsletter - Community Spotlight (Winter 2026),75.37,1811,129,34
+733,2026-05-16 00:00:00,Email Newsletter,Email Newsletter - Referral Bonus Drive (Spring 2026),178.17,3149,177,29
+232,2024-01-06 00:00:00,Local Print,Local Print - Program Highlight (Winter 2024),266.07,1524,63,5
+211,2023-12-20 00:00:00,Email Newsletter,Email Newsletter - Loyalty Appreciation (Fall 2023),106.11,3930,324,75
+144,2023-08-27 00:00:00,Referral Program,Referral Program - Referral Bonus Drive (Summer 2023),140.66,432,40,12
+520,2025-05-27 00:00:00,Local Print,Local Print - Sibling Discount Promo (Spring 2025),273.39,1827,48,6
+777,2026-08-01 00:00:00,Google Ads,Google Ads - Family Weekend Special (Summer 2026),266.06,8648,333,44
+299,2024-05-06 00:00:00,Google Ads,Google Ads - Sibling Discount Promo (Spring 2024),366.03,14057,517,117
+429,2024-12-16 00:00:00,Direct Mail,Direct Mail - Registration Push (Fall 2024),842.44,4240,217,20
+722,2026-05-26 00:00:00,Facebook,Facebook - Community Spotlight (Spring 2026),493.82,33765,786,62
+9,2023-01-15 00:00:00,Google Ads,Google Ads - Registration Push (Winter 2023),599.58,25945,766,140
+157,2023-09-21 00:00:00,Email Newsletter,Email Newsletter - Family Weekend Special (Fall 2023),86.78,1721,110,25
+540,2025-06-08 00:00:00,Referral Program,Referral Program - Registration Push (Spring 2025),-285.64,1408,208,97
+507,2025-05-05 00:00:00,Facebook,Facebook - Referral Bonus Drive (Spring 2025),651.92,37623,733,67
+437,2025-01-18 00:00:00,Instagram,Instagram - Open House Promo (Winter 2025),772.55,50265,883,49
+267,2024-03-22 00:00:00,Direct Mail,Direct Mail - New Program Awareness (Winter 2024),543.89,1884,81,1
+462,2025-02-17 00:00:00,Google Ads,Google Ads - Sibling Discount Promo (Winter 2025),1053.01,47872,1958,280
+577,2025-09-09 00:00:00,Facebook,Facebook - New Program Awareness (Fall 2025),1032.92,86905,1661,61
+339,2024-07-03 00:00:00,Direct Mail,Direct Mail - Last Chance Signup (Summer 2024),890.43,3833,121,12
+256,2024-03-04 00:00:00,Facebook,Facebook - Program Highlight (Winter 2024),584.21,21825,238,27
+629,2025-11-22 00:00:00,Community Partner,Community Partner - Season Kickoff (Fall 2025),514.66,4759,539,89
+664,2026-01-04 00:00:00,Local Print,Local Print - Community Spotlight (Winter 2026),359.26,1703,60,8
+561,2025-08-11 00:00:00,Facebook,Facebook - Family Weekend Special (Summer 2025),804.41,56134,722,54
+209,2023-12-13 00:00:00,Google Ads,Google Ads - Last Chance Signup (Fall 2023),670.93,25391,1250,247
+288,2024-04-26 00:00:00,Referral Program,Referral Program - Referral Bonus Drive (Spring 2024),273.73,1208,137,42
+2,2023-01-27 00:00:00,Facebook,Facebook - Last Chance Signup (Winter 2023),448.43,28232,339,47
+342,2024-07-11 00:00:00,Referral Program,Referral Program - Community Spotlight (Summer 2024),86.6,464,130,41
+270,2024-03-08 00:00:00,Referral Program,Referral Program - New Program Awareness (Winter 2024),167.81,786,109,37
+266,2024-03-01 00:00:00,Email Newsletter,Email Newsletter - Program Highlight (Winter 2024),55.85,920,70,16
+700,2026-03-11 00:00:00,Local Print,Local Print - Enrollment Reminder (Winter 2026),428.81,2868,105,2
+641,2025-12-06 00:00:00,Google Ads,Google Ads - Family Weekend Special (Fall 2025),1123.84,32471,1681,246
+96,2023-06-16 00:00:00,Instagram,Instagram - New Program Awareness (Spring 2023),986.78,49033,942,75
+752,2026-06-01 00:00:00,Email Newsletter,Email Newsletter - Sibling Discount Promo (Spring 2026),130.37,3037,227,44
+43,2023-03-25 00:00:00,Instagram,Instagram - Referral Bonus Drive (Winter 2023),456.57,29210,860,135
+628,2025-11-23 00:00:00,Local Print,Local Print - Season Kickoff (Fall 2025),329.57,2476,71,6
+775,2026-08-04 00:00:00,Instagram,Instagram - Community Spotlight (Summer 2026),1186.59,68309,1094,70
+650,2026-01-16 00:00:00,Facebook,Facebook - Loyalty Appreciation (Winter 2026),936.09,71193,1804,150
+46,2023-03-17 00:00:00,Google Ads,Google Ads - Early Bird Promo (Winter 2023),862.49,29000,1558,320
+162,2023-09-18 00:00:00,Referral Program,Referral Program - Season Kickoff (Fall 2023),214.76,1039,82,23
+630,2025-11-24 00:00:00,Referral Program,Referral Program - New Program Awareness (Fall 2025),114.87,466,68,23
+289,2024-05-15 00:00:00,Facebook,Facebook - Early Bird Promo (Spring 2024),870.27,53886,1132,216
+590,2025-09-28 00:00:00,Email Newsletter,Email Newsletter - Community Spotlight (Fall 2025),89.24,2379,204,36
+697,2026-03-03 00:00:00,Email Newsletter,Email Newsletter - Community Spotlight (Winter 2026),134.13,2684,334,67
+740,2026-06-14 00:00:00,Facebook,Facebook - Family Weekend Special (Spring 2026),706.42,30082,625,43
+576,2025-08-17 00:00:00,Referral Program,Referral Program - New Program Awareness (Summer 2025),490.32,1904,249,78
+316,2024-06-07 00:00:00,Google Ads,Google Ads - Early Bird Promo (Spring 2024),1288.9,38067,1374,93
+231,2024-01-22 00:00:00,Direct Mail,Direct Mail - Community Spotlight (Winter 2024),907.94,3241,153,3
+644,2025-12-14 00:00:00,Email Newsletter,Email Newsletter - Community Spotlight (Fall 2025),54.67,1289,88,22
+77,2023/05/10,Instagram,Instagram - Loyalty Appreciation (Spring 2023),460.42,22186,320,19
+634,2025-12-01 00:00:00,Facebook,Facebook - Program Highlight (Fall 2025),1270.18,59782,729,52
+755,2026-06-09 00:00:00,Community Partner,Community Partner - Sibling Discount Promo (Spring 2026),407.89,2777,159,39
+248,2024-02-27 00:00:00,Email Newsletter,Email Newsletter - Family Weekend Special (Winter 2024),50.09,1251,122,30
+477,2025-03-19 00:00:00,Google Ads,Google Ads - Sibling Discount Promo (Winter 2025),369.2,13275,494,70
+86,2023-05-28 00:00:00,Email Newsletter,Email Newsletter - Community Spotlight (Spring 2023),90.74,1789,183,38
+470,2025-03-09 00:00:00,Facebook,Facebook - Early Bird Promo (Winter 2025),891.89,54897,724,58
+226,2024-01-06 00:00:00,Google Ads,Google Ads - New Program Awareness (Winter 2024),348.25,14091,623,99
+332,2024-07-11 00:00:00,Instagram,Instagram - Family Weekend Special (Summer 2024),672.44,54266,745,45
+234,2024-01-20 00:00:00,Referral Program,Referral Program - Family Weekend Special (Winter 2024),74.67,292,59,17
+589,2025-09-11 00:00:00,Email Newsletter,Email Newsletter - Last Chance Signup (Fall 2025),93.92,3618,185,37
+476,2025-03-03 00:00:00,Instagram,Instagram - Referral Bonus Drive (Winter 2025),796.23,36838,527,48
+696,2026-03-27 00:00:00,Google Ads,Google Ads - Early Bird Promo (Winter 2026),1144.02,25301,873,113
+600,2025-10-18 00:00:00,Instagram,Instagram - Community Spotlight (Fall 2025),791.66,37863,483,37
+422,2024-12-16 00:00:00,Instagram,Instagram - Referral Bonus Drive (Fall 2024),599.46,37840,442,38
+183,2023-11-07 00:00:00,Facebook,Facebook - New Program Awareness (Fall 2023),267.38,13703,144,17
+618,2025-11-13 00:00:00,Instagram,Instagram - New Program Awareness (Fall 2025),1155.2,75786,1813,124
+333,2024-07-14 00:00:00,Google Ads,Google Ads - Community Spotlight (Summer 2024),776.39,28798,1213,275
+439,2025-01-06 00:00:00,Instagram,Instagram - Family Weekend Special (Winter 2025),1297.93,70484,875,46
+50,2023-03-08 00:00:00,Email Newsletter,Email Newsletter - Program Highlight (Winter 2023),74.73,1750,134,30
+6,2023-01-05 00:00:00,Instagram,Instagram - Community Spotlight (Winter 2023),517.33,40667,552,64
+530,2025-06-11 00:00:00,Instagram,Instagram - Season Kickoff (Spring 2025),568.75,25754,447,35
+235,2024-02-01 00:00:00,Facebook,Facebook - Program Highlight (Winter 2024),718.92,35479,945,62
+487,2025-04-14 00:00:00,Facebook,Facebook - Community Spotlight (Spring 2025),1070.5,64654,1120,161
+741,2026-06-04 00:00:00,Facebook,Facebook - Loyalty Appreciation (Spring 2026),676.81,32473,696,62
+498,2025-04-06 00:00:00,Google Ads,Google Ads - Loyalty Appreciation (Spring 2025),555.57,15937,780,225
+702,2026-03-12 00:00:00,Referral Program,Referral Program - Early Bird Promo (Winter 2026),218.53,654,97,37
+107,2023-06-17 00:00:00,Community Partner,Community Partner - Community Spotlight (Spring 2023),-310.84,2034,234,50
+444,2025-01-08 00:00:00,Google Ads,Google Ads - Open House Promo (Winter 2025),369.48,10090,489,111
+489,2025-04-14 00:00:00,Facebook,Facebook - Referral Bonus Drive (Spring 2025),1206.18,74273,1599,273
+647,2025-12-20 00:00:00,Community Partner,Community Partner - Community Spotlight (Fall 2025),200.34,1738,156,34
+13,2023-01-21 00:00:00,Email Newsletter,Email Newsletter - Referral Bonus Drive (Winter 2023),111.95,2246,218,88
+191,2023-11-10 00:00:00,Google Ads,Google Ads - Loyalty Appreciation (Fall 2023),551.48,16247,677,97
+283,2024-04-01 00:00:00,Email Newsletter,Email Newsletter - Last Chance Signup (Spring 2024),89.1,3029,307,49
+30,2023-02-18 00:00:00,Google Ads,Google Ads - Season Kickoff (Winter 2023),610.9,13706,606,105
+170,2023-10-10 00:00:00,INSTAGRAM,Instagram - Registration Push (Fall 2023),935.14,75546,1426,115
+181,2023-11-27 00:00:00,Facebook,Facebook - Open House Promo (Fall 2023),816.18,59335,1219,177
+101,2023-06-22 00:00:00,Google Ads,Google Ads - Referral Bonus Drive (Spring 2023),687.28,23555,1740,221
+198,2023-11-10 00:00:00,Referral Program,Referral Program - Referral Bonus Drive (Fall 2023),294.52,1085,125,22
+496,2025-04-16 00:00:00,Google Ads,Google Ads - Registration Push (Spring 2025),654.32,12923,571,67
+648,2025-12-05 00:00:00,Referral Program,Referral Program - Open House Promo (Fall 2025),342.12,1925,466,183
+759,2026-07-11 00:00:00,Facebook,Facebook - Enrollment Reminder (Summer 2026),1265.52,60710,1295,96
+727,2026-05-26 00:00:00,Instagram,Instagram - Open House Promo (Spring 2026),1285.42,83441,1755,131
+374,2024-09-15 00:00:00,Email Newsletter,Email Newsletter - Early Bird Promo (Fall 2024),156.43,5385,658,133
+679,2026-02-12 00:00:00,Email Newsletter,Email Newsletter - New Program Awareness (Winter 2026),84.98,2342,158,31
+693,2026-03-23 00:00:00,Google Ads,Google Ads - Open House Promo (Winter 2026),-1006.65,29233,1128,122
+649,2026-01-03 00:00:00,Facebook,Facebook - Sibling Discount Promo (Winter 2026),1239.44,66433,981,86
+461,2025-02-08 00:00:00,Google Ads,Google Ads - Program Highlight (Winter 2025),N/A,11072,631,78
+414,2024-11-11 00:00:00,Referral Program,Referral Program - Open House Promo (Fall 2024),93.42,388,90,29
+132,2023-08-17 00:00:00,Instagram,Instagram - Sibling Discount Promo (Summer 2023),900.45,53991,790,74
+40,2023-03-05 00:00:00,Facebook,Facebook - Registration Push (Winter 2023),363.29,24809,337,30
+435,2025-01-10 00:00:00,Facebook,Facebook - Family Weekend Special (Winter 2025),1208.39,72173,1293,111
+216,2023-12-11 00:00:00,Referral Program,Referral Program - Early Bird Promo (Fall 2023),227.22,1074,205,81
+556,2025-07-10 00:00:00,Local Print,Local Print - Family Weekend Special (Summer 2025),351.5,2667,115,12
+567,2025-08-21 00:00:00,Google Ads,Google Ads - Early Bird Promo (Summer 2025),903.63,26968,1114,124
+475,2025-03-26 00:00:00,Instagram,Instagram - Open House Promo (Winter 2025),511.59,34469,774,63
+457,2025-02-15 00:00:00,Instagram,Instagram - Sibling Discount Promo (Winter 2025),915.28,51166,856,69
+261,2024-03-12 00:00:00,Google Ads,Google Ads - Enrollment Reminder (Winter 2024),716.01,21815,1144,182
+36,2023-02-08 00:00:00,Referral Program,Referral Program - Registration Push (Winter 2023),278.24,1018,230,50
+310,2024-06-22 00:00:00,Facebook,Facebook - Community Spotlight (Spring 2024),409.2,15516,295,42
+277,2024-04-19 00:00:00,Instagram,Instagram - Early Bird Promo (Spring 2024),670.79,47337,973,153
+637,2025-12-13 00:00:00,Instagram,Instagram - Enrollment Reminder (Fall 2025),524.16,26652,429,24
+655,2026-01-11 00:00:00,Instagram,Instagram - New Program Awareness (Winter 2026),615,34050,708,67
+623,2025-11-16 00:00:00,Google Ads,Google Ads - Early Bird Promo (Fall 2025),620.74,18705,929,156
+394,2024-10-09 00:00:00,Local Print,Local Print - Program Highlight (Fall 2024),428.76,2492,64,2
+108,2023-06-10 00:00:00,Referral Program,Referral Program - Sibling Discount Promo (Spring 2023),313,1903,266,72
+738,2026-05-11 00:00:00,Referral Program,Referral Program - Program Highlight (Spring 2026),276.82,997,79,35
+525,2025-06-23 00:00:00,Facebook,Facebook - Loyalty Appreciation (Spring 2025),1211.09,78119,1312,124
+48,2023-03-02 00:00:00,Google,Google Ads - Open House Promo (Winter 2023),611.29,20775,755,233
+204,2023-12-02 00:00:00,Instagram,Instagram - New Program Awareness (Fall 2023),390.37,20509,348,48
+724,2026-05-22 00:00:00,Facebook,Facebook - Loyalty Appreciation (Spring 2026),1847.21,85375,1492,197
+632,2025-12-01 00:00:00,Facebook,Facebook - Loyalty Appreciation (Fall 2025),844.99,37792,678,48
+22,2023-02-21 00:00:00,Facebook,Facebook - Early Bird Promo (Winter 2023),770.72,50336,829,69
+403,2024-11-23 00:00:00,Instagram,Instagram - Loyalty Appreciation (Fall 2024),733.84,40444,715,62
+84,2023-05-09 00:00:00,Google Ads,Google Ads - Open House Promo (Spring 2023),377.25,9547,769,148
+131,2023-08-12 00:00:00,Instagram,Instagram - Referral Bonus Drive (Summer 2023),475.39,32175,440,45
+416,2024-12-28 00:00:00,Facebook,Facebook - Open House Promo (Fall 2024),397.15,26966,432,24
+698,2026-03-20 00:00:00,Email Newsletter,Email Newsletter - Last Chance Signup (Winter 2026),76.22,1228,126,30
+287,2024-04-09 00:00:00,Community Partner,Community Partner - New Program Awareness (Spring 2024),344.21,2813,290,61
+124,2023-07-26 00:00:00,Local Print,Local Print - Program Highlight (Summer 2023),268.95,2515,89,5
+34,2023-02-25 00:00:00,Local Print,Local Print - Referral Bonus Drive (Winter 2023),351.32,2340,54,1
+517,2025-05-14 00:00:00,Email Newsletter,Email Newsletter - Early Bird Promo (Spring 2025),149.75,4044,356,131
+20,2023-02-14 00:00:00,Facebook,Facebook - Last Chance Signup (Winter 2023),847.98,40954,846,126
+725,2026-05-07 00:00:00,Instagram,Instagram - Sibling Discount Promo (Spring 2026),1453.39,85282,1083,69
+220,2024-01-09 00:00:00,Facebook,Facebook - New Program Awareness (Winter 2024),705.05,46548,771,62
+720,2026-04-01 00:00:00,Referral Program,Referral Program - Enrollment Reminder (Spring 2026),224.29,1357,155,56
+482,2025-03-07 00:00:00,Email Newsletter,Email Newsletter - Referral Bonus Drive (Winter 2025),69.57,2109,112,16
+357,2024-08-14 00:00:00,Direct Mail,Direct Mail - Season Kickoff (Summer 2024),938.92,2811,118,8
+662,2026-01-08 00:00:00,Email Newsletter,Email Newsletter - New Program Awareness (Winter 2026),101.83,2071,243,74
+225,2024-01-21 00:00:00,Google Ads,Google Ads - Program Highlight (Winter 2024),407.72,8521,664,106
+93,2023-06-17 00:00:00,Facebook,Facebook - Loyalty Appreciation (Spring 2023),1120.26,127046,1502,315
+152,2023-09-08 00:00:00,Instagram,Instagram - Sibling Discount Promo (Fall 2023),646.67,28096,594,68
+765,2026-07-16 00:00:00,Google Ads,Google Ads - Program Highlight (Summer 2026),631.73,21560,1109,241
+318,2024-06-22 00:00:00,Google Ads,Google Ads - Enrollment Reminder (Spring 2024),333.94,14244,694,92
+449,2025-01-06 00:00:00,Community Partner,Community Partner - Early Bird Promo (Winter 2025),569.48,5075,434,96
+523,2025-06-20 00:00:00,Facebook,Facebook - Family Weekend Special (Spring 2025),610.33,30843,438,69
+280,2024-04-22 00:00:00,Google Ads,Google Ads - Loyalty Appreciation (Spring 2024),959.65,26569,1398,281
+584,2025-09-13 00:00:00,Instagram,Instagram - Last Chance Signup (Fall 2025),1422.82,77338,1824,121
+605,2025-10-13 00:00:00,Google Ads,Google Ads - Enrollment Reminder (Fall 2025),422.98,16553,398,53
+350,2024-08-06 00:00:00,Instagram,Instagram - Last Chance Signup (Summer 2024),1227.25,66043,915,89
+375,2024-09-24 00:00:00,Direct Mail,Direct Mail - New Program Awareness (Fall 2024),436.38,1902,89,7
+401,2024-11-16 00:00:00,Instagram,Instagram - Sibling Discount Promo (Fall 2024),836.36,50627,708,57
+705,2026-04-11 00:00:00,Facebook,Facebook - Sibling Discount Promo (Spring 2026),812.17,43606,1011,68
+258,2024-03-03 00:00:00,Instagram,Instagram - Season Kickoff (Winter 2024),542.87,24668,438,61
+73,2023-05-12 00:00:00,Facebook,Facebook - Sibling Discount Promo (Spring 2023),782.76,50084,662,91
+196,2023-11-02 00:00:00,Local Print,Local Print - Community Spotlight (Fall 2023),363.01,2466,91,9
+484,2025-03-15 00:00:00,Local Print,Local Print - Community Spotlight (Winter 2025),333.51,1924,77,9
+138,2023-08-16 00:00:00,Google Ads,Google Ads - Registration Push (Summer 2023),1078.12,27657,1014,133
+495,2025-04-06 00:00:00,Google Ads,Google Ads - Program Highlight (Spring 2025),614.29,14914,963,100
+551,2025-07-26 00:00:00,Google Ads,Google Ads - Family Weekend Special (Summer 2025),251.96,9577,320,50
+463,2025-02-27 00:00:00,Email Newsletter,Email Newsletter - Last Chance Signup (Winter 2025),52.51,1018,101,22
+202,2023-12-07 00:00:00,Facebook,Facebook - Registration Push (Fall 2023),949.89,49992,1016,118
+313,2024-06-04 00:00:00,Instagram,Instagram - Early Bird Promo (Spring 2024),886.26,36442,422,46
+291,2024-05-04 00:00:00,Facebook,Facebook - New Program Awareness (Spring 2024),867.02,46491,1007,77
+190,2023-11-25 00:00:00,Google Ads,Google Ads - Community Spotlight (Fall 2023),480.9,15359,953,138
+113,09-07-2023,Instagram,Instagram - Season Kickoff (Summer 2023),878.88,48616,811,45
+184,2023-11-26 00:00:00,Facebook,Facebook - Program Highlight (Fall 2023),534.96,31674,454,47
+153,2023-09-16 00:00:00,Google Ads,Google Ads - Sibling Discount Promo (Fall 2023),625.6,12944,792,77
+326,2024-07-10 00:00:00,Facebook,Facebook - Referral Bonus Drive (Summer 2024),795.39,46338,686,115
+704,2026-04-13 00:00:00,Facebook,Facebook - Family Weekend Special (Spring 2026),1336.28,61467,743,57
+45,2023-03-05 00:00:00,Google,Google Ads - Program Highlight (Winter 2023),757.3,23466,846,134
+445,2025-01-26 00:00:00,Email Newsletter,Email Newsletter - Early Bird Promo (Winter 2025),47.31,1116,119,17
+7,2023-01-06 00:00:00,Instagram,Instagram - Family Weekend Special (Winter 2023),525.57,32532,687,42
+251,2024-02-18 00:00:00,Community Partner,Community Partner - Early Bird Promo (Winter 2024),177.5,1854,289,110
+76,2023-05-24 00:00:00,Facebook,Facebook - New Program Awareness (Spring 2023),422.09,32005,869,113
+513,2025-05-09 00:00:00,Google Ads,Google Ads - Early Bird Promo (Spring 2025),826.45,16845,716,90
+392,2024-10-09 00:00:00,Email Newsletter,Email Newsletter - Sibling Discount Promo (Fall 2024),85.35,1664,114,32
+433,2025-01-08 00:00:00,Facebook,Facebook - Enrollment Reminder (Winter 2025),435.08,15382,315,35
+69,2023-04-21 00:00:00,Direct Mail,Direct Mail - Referral Bonus Drive (Spring 2023),685.31,3119,97,7
+168,2023-10-15 00:00:00,Instagram,Instagram - Registration Push (Fall 2023),376.78,22416,402,43
+731,2026-05-19 00:00:00,Google,Google Ads - Family Weekend Special (Spring 2026),575.61,13842,416,42
+555,2025-07-21 00:00:00,Direct Mail,Direct Mail - Family Weekend Special (Summer 2025),466.07,2390,86,4
+367,2024-09-11 00:00:00,Instagram,Instagram - Registration Push (Fall 2024),686.25,52695,902,72
+346,2024-08-16 00:00:00,Facebook,Facebook - Last Chance Signup (Summer 2024),423.44,23188,462,51
+585,2025-09-09 00:00:00,Google Ads,Google Ads - Enrollment Reminder (Fall 2025),625.2,25535,1038,223
+536,2025-06-04 00:00:00,Email Newsletter,Email Newsletter - Referral Bonus Drive (Spring 2025),154.94,2418,288,81
+399,2024-11-07 00:00:00,Facebook,Facebook - Season Kickoff (Fall 2024),555.03,24475,274,31
+186,2023-11-23 00:00:00,Instagram,Instagram - Enrollment Reminder (Fall 2023),661,36509,501,52
+349,2024-08-28 00:00:00,Instagram,Instagram - Sibling Discount Promo (Summer 2024),680.84,41866,582,68
+616,2025-11-15 00:00:00,Facebook,Facebook - Open House Promo (Fall 2025),1393.9,93179,2010,71
+212,2023-12-03 00:00:00,Email Newsletter,Email Newsletter - Enrollment Reminder (Fall 2023),66.69,1972,175,46
+580,2025-09-07 00:00:00,Facebook,Facebook - Season Kickoff (Fall 2025),920.02,58412,1070,92
+503,2025-04-07 00:00:00,Community Partner,Community Partner - Open House Promo (Spring 2025),424.6,4081,582,140
+538,2025-06-19 00:00:00,Local Print,Local Print - Community Spotlight (Spring 2025),357.38,2157,57,9
+197,2023-11-20 00:00:00,Community Partner,Community Partner - Enrollment Reminder (Fall 2023),122.01,941,170,292
+176,2023-10-06 00:00:00,Email Newsletter,Email Newsletter - Loyalty Appreciation (Fall 2023),105.73,3580,341,76
